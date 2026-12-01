@@ -1,16 +1,13 @@
 {
- "id": "20261201-182046-standard-cible-partiel",
- "date": "2026-12-01T18:21:09.772Z",
- "niveau": "standard",
- "pages": "/qui-suis-je",
- "etapes": [
-  "fichiers",
-  "mesures"
- ],
+ "id": "20261201-184916-complet",
+ "date": "2026-12-01T19:12:03.286Z",
+ "niveau": "complet",
+ "pages": "toutes",
+ "etapes": "toutes",
  "version": "2",
  "echecs": 0,
- "aRegarder": 0,
- "nonLances": 0,
+ "aRegarder": 17,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }
