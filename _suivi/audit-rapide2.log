@@ -1,0 +1,13 @@
+… fichiers
+  fait en 0 s
+… mesures
+  22/36
+  fait en 53 s
+… mesures:balayage
+  fait en 0 s
+… films
+  fait en 145 s
+
+Échecs : 2 · À regarder : 5 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --rapide --pages=/,/le-service,/les-montures --seulement=fichiers,mesures
+Rapport : /home/claude/heoloptic-maquette/_audit/rapport/rapport.md (passe 20261201-163804-rapide-cible-partiel)

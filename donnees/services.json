@@ -1,0 +1,6 @@
+[
+  { "titre": "Lunettes et verres", "texte": "Lunettes de vue et de soleil, verres unifocaux et progressifs, plus de 350 montures à essayer.", "image": "grok/service-verres", "alt": "Un verre de lunettes posé sur un rocher : à travers lui, l'horizon est net, le reste est flou", "sujet": "lunettes" },
+  { "titre": "Lentilles de contact", "texte": "Les lentilles aussi se choisissent et se suivent sans vous déplacer.", "image": "grok/service-lentilles", "alt": "Un étui à lentilles et un flacon blanc sur une étagère de salle de bain, au soleil du matin", "sujet": "lentilles" },
+  { "titre": "Basse vision", "texte": "Une expertise que Yoann a développée pendant ses 12 années à la tête d'un magasin d'Audierne.", "image": "grok/service-basse-vision", "alt": "Une grande loupe à manche en bois posée sur une nappe en lin, près d'une fenêtre", "sujet": "basse-vision" },
+  { "titre": "Réglages et réparations", "texte": "Sur simple demande. Le montage des verres est réalisé dans l'atelier.", "image": "reglage", "alt": "Une monture écaille et les pinces de réglage de l'opticien sur un plan de travail en bois", "sujet": "reglage" }
+]

@@ -1,0 +1,1297 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.etapes-liste.fx-fini > li.etape:nth-of-type(1) > span.etape-n > b « 01 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.etapes-liste.fx-fini > li.etape:nth-of-type(2) > span.etape-n > b « 02 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.etapes-liste.fx-fini > li.etape:nth-of-type(3) > span.etape-n > b « 03 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.etapes-liste.fx-fini > li.etape:nth-of-type(4) > span.etape-n > b « 04 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.46:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#yoann > div.conteneur.yoann-grille > div:nth-of-type(2) > p.surtitre:nth-of-type(1) « QUI SUIS-JE ? »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(4) > text",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(1) > text",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(5) > text",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(1) > text",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "montures-armor-lux (3/5, faible, 36 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "li.rangee-carte:nth-of-type(2) > figure.media.rangee-media > picture > img « Une monture rouge Armor Lux, fabriquée en France,  »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "montures-filets (3/5, faible, 36 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "li.rangee-carte:nth-of-type(3) > figure.media.rangee-media > picture > img « Deux montures posées sur des filets de pêche, avec »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "montures-sport (3/5, faible, 36 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "li.rangee-carte:nth-of-type(4) > figure.media.rangee-media > picture > img « Un masque de plongée à la vue posé sur les rochers »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "montures-enfants (3/5, faible, 36 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "li.rangee-carte:nth-of-type(5) > figure.media.rangee-media > picture > img « Deux peluches qui portent des lunettes d'enfant, u »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "ol.etapes-liste > li.etape:nth-of-type(1) > span.etape-n > b « 01 »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "ol.etapes-liste > li.etape:nth-of-type(2) > span.etape-n > b « 02 »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "ol.etapes-liste > li.etape:nth-of-type(3) > span.etape-n > b « 03 »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "ol.etapes-liste > li.etape:nth-of-type(4) > span.etape-n > b « 04 »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.zone-grille > figure.carte > svg.carte-svg > rect.carte-mer",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(1)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.zone-grille > figure.carte > svg.carte-svg > path.carte-terre:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(2)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.zone-grille > figure.carte > svg.carte-svg > path.carte-terre:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(3)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.zone-grille > figure.carte > svg.carte-svg > rect.carte-mer",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(4)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.zone-grille > figure.carte > svg.carte-svg > rect.carte-mer",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(5)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.zone-grille > figure.carte > svg.carte-svg > rect.carte-mer",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(6)",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": ".yoann-grille > div:nth-child(2) > .surtitre",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.93:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-plein-texte:nth-of-type(1) > h1.titre.ouv-titre > span.hl:nth-of-type(2) > em.hero-ligne « n'est pas très nette »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-plein-texte:nth-of-type(1) > p.statut:nth-of-type(3) « Aujourd'hui, rendez-vous possibles jusqu'à 20 h »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(4) > text",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(1) > text",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(5) > text",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(1) > text",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.46:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#secteur > div.conteneur.secteur-grille > div > p.surtitre:nth-of-type(1) « SECTEUR ET HORAIRES »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.secteur-grille > figure.carte > svg.carte-svg > rect.carte-mer",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(6)",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".secteur-grille > div > .surtitre",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.secteur-grille > figure.carte > svg.carte-svg > rect.carte-mer",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(1)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.secteur-grille > figure.carte > svg.carte-svg > path.carte-terre:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(2)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.secteur-grille > figure.carte > svg.carte-svg > path.carte-terre:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(3)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.secteur-grille > figure.carte > svg.carte-svg > rect.carte-mer",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(4)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.secteur-grille > figure.carte > svg.carte-svg > rect.carte-mer",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-villes:nth-of-type(1) > g.carte-ville:nth-of-type(5)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#etape-1 > div.deroule-texte:nth-of-type(1) > span.etape-n > b « 01 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#etape-2 > div.deroule-texte > span.etape-n > b « 02 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#etape-3 > div.deroule-texte > span.etape-n > b « 03 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#etape-4 > div.deroule-texte > span.etape-n > b « 04 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.46:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#lieux > div.conteneur > p.surtitre « LES LIEUX »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "4.31:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-plein-texte:nth-of-type(1) > p.surtitre:nth-of-type(1) « LE SERVICE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "3.08:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-plein-texte:nth-of-type(1) > p.surtitre:nth-of-type(1) « LE SERVICE »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "#lieux > .conteneur > .surtitre",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.76:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/les-montures",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-plein-texte:nth-of-type(2) > p.surtitre:nth-of-type(1) « LES MONTURES »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par section#debut > div.ouv-badge.ouv-badge--verre:nth-of-type(3) > svg.soleil.ouv-badge-svg",
+      "etape": "mesures",
+      "page": "/les-montures",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-plein-texte:nth-of-type(2) > p.hero-info:nth-of-type(4) « Déplacement et devis gratuits »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.28:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/les-montures",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-plein-texte:nth-of-type(2) > h1.titre.ouv-titre > span.hl:nth-of-type(2) > em.hero-ligne « dans la mallette »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "3.25:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/les-montures",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-plein-texte:nth-of-type(2) > p.ouv-p.masque-ecran-tres-bas:nth-of-type(2) « Classiques, vintage, originales, éco-responsables  »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.46:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#parcours > div.conteneur.parcours-grille > div > p.surtitre « LE PARCOURS »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".parcours-grille > div > .surtitre",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.conteneur.ouv-portrait-grille > div.ouv-portrait-texte:nth-of-type(1) > p.hero-info:nth-of-type(4) « 06 61 53 30 74 · du lundi au samedi, 9 h – 20 h »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : effet signature qui ne se manipule pas (point 1)",
+      "detail": "aucun élément data-grille=\"manipuler\" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : rien ne relie les sections (point 4)",
+      "detail": "sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille=\"fil\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : aucun titre ne fait l’événement (point 5)",
+      "detail": "sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille=\"typo\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : action principale sans retour physique (point 7)",
+      "detail": "ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille=\"retour\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : objet d’ouverture hors du premier écran",
+      "detail": "156 × 33 px visibles : l’intro et le voile s’ouvrent depuis le centre de l’écran à cette taille",
+      "etape": "grille",
+      "page": "/",
+      "taille": "390×844",
+      "lieux": [
+        "390×844"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#lieux > div.conteneur.lieux-grille > figure.media.lieux-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#avantages « LES CONDITIONS Les bons comptes, en clair 1 € La 2 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « « » »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.yoann-grille > div:nth-of-type(2) > blockquote.citation > p « « Un vrai service de proximité. » »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(3) > span.pied-libelle:nth-of-type(1) « E-mail : »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-plein-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(3) > span.pied-libelle:nth-of-type(1) « E-mail : »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-plein-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(3) > span.pied-libelle:nth-of-type(1) « E-mail : »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-plein-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#etape-3 > figure.media.deroule-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#etape-4 > figure.media.deroule-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.cartes-3.fx-fini > li.carte-lieu:nth-of-type(1) > figure.media.carte-lieu-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.cartes-3.fx-fini > li.carte-lieu:nth-of-type(2) > figure.media.carte-lieu-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.cartes-3.fx-fini > li.carte-lieu:nth-of-type(3) > figure.media.carte-lieu-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#lunettes > figure.media.service-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#lentilles > figure.media.service-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#basse-vision > figure.media.service-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(3) > span.pied-libelle:nth-of-type(1) « E-mail : »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/le-service",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#faq « QUESTIONS FRÉQUENTES Vos questions, nos réponses L »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/les-montures",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(3) > span.pied-libelle:nth-of-type(1) « E-mail : »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « « » »",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.heol-grille > div:nth-of-type(2) > blockquote.citation.citation--claire > p « « Un vrai service de proximité. » »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(3) > span.pied-libelle:nth-of-type(1) « E-mail : »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 89 ms (différence 49 %) (films/retour-avant-1366.png)",
+      "etape": "films",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "retour avant",
+      "lieux": [
+        "1366×768 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 122 ms (différence 37 %) (films/retour-avant-1366.png)",
+      "etape": "films",
+      "page": "/le-service",
+      "taille": "1366×768",
+      "mode": "retour avant",
+      "lieux": [
+        "1366×768 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour arrière : changement brusque",
+      "detail": "à 66 ms (différence 45 %) (films/retour-arrière-390.png)",
+      "etape": "films",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "retour arrière",
+      "lieux": [
+        "390×844 retour arrière"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 70 ms (différence 57 %) (films/retour-avant-390.png)",
+      "etape": "films",
+      "page": "/le-service",
+      "taille": "390×844",
+      "mode": "retour avant",
+      "lieux": [
+        "390×844 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (6.7 %), voir comparaisons/rechargement-*.png",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (5.0 %), voir comparaisons/rechargement-les-montures-*.png",
+      "etape": "parcours",
+      "page": "/les-montures",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (6.5 %), voir comparaisons/rechargement-qui-suis-je-*.png",
+      "etape": "parcours",
+      "page": "/qui-suis-je",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "trace : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "path",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "trace : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "path",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "film de l'ouverture /contact 1366×768",
+      "raison": "cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "grille wouahou": 3,
+    "mesures": 36,
+    "films d’ouverture": 9,
+    "films de transition": 10,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 6,
+    "liens et boutons": 6,
+    "liens profonds": 16,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 5,
+    "tient dans l’écran": 2,
+    "fluidité": 10,
+    "défilement selon l’appareil": 5,
+    "mouvement": 10,
+    "effets du plan": 11,
+    "souris immobile": 4,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 3 étape(s) notée(s), 32 min de travail pour 70 min de budget, 17 min d’attente de l’utilisateur.",
+    "Audit rapide : étapes lourdes sur /, /contact, /le-service, /les-montures, /qui-suis-je.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture / (1366×768) : 2762 ms depuis le premier octet",
+    "Ouverture /le-service (1366×768) : 2777 ms depuis le premier octet",
+    "Ouverture /les-montures (1366×768) : 2895 ms depuis le premier octet",
+    "Ouverture /qui-suis-je (1366×768) : 2758 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2793 ms depuis le premier octet",
+    "Ouverture /contact (390×844) : 2755 ms depuis le premier octet",
+    "Ouverture /le-service (390×844) : 2760 ms depuis le premier octet",
+    "Ouverture /les-montures (390×844) : 2909 ms depuis le premier octet",
+    "film de l'ouverture /les-montures 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /qui-suis-je (390×844) : 2753 ms depuis le premier octet",
+    "Bords de l’écran : 367 images d’intro, 20 de voile et 112 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran / : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /le-service : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /qui-suis-je : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 383, tâche la plus longue 0 ms",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 187, tâche la plus longue 0 ms",
+    "Fluidité /le-service 1366×768 (molette) : 0 % d'images lentes sur 391, tâche la plus longue 0 ms",
+    "Fluidité /les-montures 1366×768 (molette) : 0 % d'images lentes sur 281, tâche la plus longue 0 ms",
+    "Fluidité /qui-suis-je 1366×768 (molette) : 0 % d'images lentes sur 230, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1428, tâche la plus longue 0 ms",
+    "Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1355, tâche la plus longue 0 ms",
+    "Fluidité /le-service 390×844 (doigt) : 0 % d'images lentes sur 1338, tâche la plus longue 0 ms",
+    "Fluidité /les-montures 390×844 (doigt) : 0 % d'images lentes sur 1343, tâche la plus longue 0 ms",
+    "Fluidité /qui-suis-je 390×844 (doigt) : 0 % d'images lentes sur 1348, tâche la plus longue 0 ms",
+    "Vitesse / : 0.56 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /contact : 0.54 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /le-service : 0.54 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /les-montures : 0.36 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /qui-suis-je : 0.39 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": [
+    {
+      "cle": "manipuler",
+      "nom": "1. L’effet signature se manipule",
+      "statut": "absent",
+      "detail": "aucun data-grille=\"manipuler\" sur l’accueil"
+    },
+    {
+      "cle": "intro",
+      "nom": "2. L’intro devient la page",
+      "statut": "présent",
+      "detail": "objet d’ouverture sur 5 page(s), versObjet dans l’intro"
+    },
+    {
+      "cle": "voile",
+      "nom": "3. La transition reprend le motif",
+      "statut": "présent",
+      "detail": "voile en vague"
+    },
+    {
+      "cle": "fil",
+      "nom": "4. Quelque chose relie les sections et les pages",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "typo",
+      "nom": "5. Un titre fait l’événement sur chaque page",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "scene",
+      "nom": "6. La scène est un geste du métier",
+      "statut": "sans objet",
+      "detail": "aucune scène épinglée marquée ni galerie générique"
+    },
+    {
+      "cle": "retour",
+      "nom": "7. L’action principale a un retour physique",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    }
+  ]
+}

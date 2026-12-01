@@ -1,0 +1,6 @@
+{
+  "siteActuel": "www.heoloptic.fr",
+  "pagesTypes": ["/", "/le-service", "/les-montures", "/qui-suis-je", "/contact"],
+  "effets": ["verre-correcteur", "mise-au-point", "tournee", "echelle", "soleil-tourne", "soleil-portrait", "montures-rangee", "table-au-soleil", "mise-au-point-ouverture", "route-du-cap", "titre-flou"],
+  "grille": { "dispenses": {} }
+}

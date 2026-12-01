@@ -1,0 +1,6 @@
+[
+  { "gros": "1 €", "titre": "La 2e paire", "texte": "Dès 150 € d'achat en verres unifocaux, ou 240 € en progressifs, sur une sélection de montures.", "note": "Hors 100 % Santé, non cumulable." },
+  { "gros": "0 €", "titre": "Le déplacement", "texte": "Du lundi au samedi, de 9 h à 20 h, sur rendez-vous, dans tout le secteur.", "note": "Autres secteurs sur demande." },
+  { "gros": "2 ans", "titre": "Garantie casse", "texte": "Monture et verres, à compter de la facture, pour un usage normal.", "note": "Franchise de 40 % sur les verres." },
+  { "gros": "3 mois", "titre": "Pour s'adapter", "texte": "Une gêne avec vos nouveaux verres ? Un échange, une fois, pour la même correction.", "note": "Changement de monture non couvert." }
+]

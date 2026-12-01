@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page introuvable | Héol Optic</title>
+<meta name="description" content="Cette page n&#39;existe pas ou plus.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://heoloptic-maquette.vercel.app/404">
+<style>:root{--fond:#F6F0E4;--texte:#13293A;--voile-fond:#13293A;--ouverture-fond:#13293A;--menu-fond:#ECE2CF}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F6F0E4">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Héol Optic">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Page introuvable | Héol Optic">
+<meta property="og:description" content="Cette page n&#39;existe pas ou plus.">
+<meta property="og:url" content="https://heoloptic-maquette.vercel.app/404">
+<meta property="og:image" content="https://heoloptic-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Héol Optic, l&#39;opticien qui vient jusqu&#39;à vous">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Optician","name":"Héol Optic","description":"Opticien à domicile dans le Cap Sizun, le Pays de Douarnenez et le Haut Pays Bigouden : lunettes, verres, lentilles de contact et basse vision. Déplacement gratuit sur rendez-vous.","url":"https://heoloptic-maquette.vercel.app/","telephone":"+33661533074","email":"yoann@heoloptic.fr","areaServed":["Cap Sizun","Pays de Douarnenez","Haut Pays Bigouden"],"founder":{"@type":"Person","name":"Yoann Garnier","jobTitle":"Opticien diplômé"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"20:00"}],"sameAs":["https://www.facebook.com/heoloptic"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><svg class="soleil voile-soleil" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><g class="soleil-rayons"><path d="M136.0 100.0L174.0 100.0M137.5 105.9L163.3 110.0M134.2 111.1L170.4 122.9M133.9 117.3L157.1 129.1M129.1 121.2L159.9 143.5M126.9 126.9L145.3 145.3M121.2 129.1L143.5 159.9M117.3 133.9L129.1 157.1M111.1 134.2L122.9 170.4M105.9 137.5L110.0 163.3M100.0 136.0L100.0 174.0M94.1 137.5L90.0 163.3M88.9 134.2L77.1 170.4M82.7 133.9L70.9 157.1M78.8 129.1L56.5 159.9M73.1 126.9L54.7 145.3M70.9 121.2L40.1 143.5M66.1 117.3L42.9 129.1M65.8 111.1L29.6 122.9M62.5 105.9L36.7 110.0M64.0 100.0L26.0 100.0M62.5 94.1L36.7 90.0M65.8 88.9L29.6 77.1M66.1 82.7L42.9 70.9M70.9 78.8L40.1 56.5M73.1 73.1L54.7 54.7M78.8 70.9L56.5 40.1M82.7 66.1L70.9 42.9M88.9 65.8L77.1 29.6M94.1 62.5L90.0 36.7M100.0 64.0L100.0 26.0M105.9 62.5L110.0 36.7M111.1 65.8L122.9 29.6M117.3 66.1L129.1 42.9M121.2 70.9L143.5 40.1M126.9 73.1L145.3 54.7M129.1 78.8L159.9 56.5M133.9 82.7L157.1 70.9M134.2 88.9L170.4 77.1M137.5 94.1L163.3 90.0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></g><circle class="soleil-pupille" cx="100" cy="100" r="27"/><circle class="soleil-reflet" cx="91" cy="91" r="6.5"/><path class="soleil-cercle" d="M178 70C190 120 150 182 92 180C38 178 8 132 22 80C34 36 82 14 128 22" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg><span data-voile-libelle>Page introuvable</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true" data-gouttiere="#13293A">
+  <div class="ouv-ciel">
+    <div class="ouv-soleil" data-ouverture-objet><svg class="soleil ouv-soleil-svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><g class="soleil-rayons"><path d="M136.0 100.0L174.0 100.0M137.5 105.9L163.3 110.0M134.2 111.1L170.4 122.9M133.9 117.3L157.1 129.1M129.1 121.2L159.9 143.5M126.9 126.9L145.3 145.3M121.2 129.1L143.5 159.9M117.3 133.9L129.1 157.1M111.1 134.2L122.9 170.4M105.9 137.5L110.0 163.3M100.0 136.0L100.0 174.0M94.1 137.5L90.0 163.3M88.9 134.2L77.1 170.4M82.7 133.9L70.9 157.1M78.8 129.1L56.5 159.9M73.1 126.9L54.7 145.3M70.9 121.2L40.1 143.5M66.1 117.3L42.9 129.1M65.8 111.1L29.6 122.9M62.5 105.9L36.7 110.0M64.0 100.0L26.0 100.0M62.5 94.1L36.7 90.0M65.8 88.9L29.6 77.1M66.1 82.7L42.9 70.9M70.9 78.8L40.1 56.5M73.1 73.1L54.7 54.7M78.8 70.9L56.5 40.1M82.7 66.1L70.9 42.9M88.9 65.8L77.1 29.6M94.1 62.5L90.0 36.7M100.0 64.0L100.0 26.0M105.9 62.5L110.0 36.7M111.1 65.8L122.9 29.6M117.3 66.1L129.1 42.9M121.2 70.9L143.5 40.1M126.9 73.1L145.3 54.7M129.1 78.8L159.9 56.5M133.9 82.7L157.1 70.9M134.2 88.9L170.4 77.1M137.5 94.1L163.3 90.0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></g><circle class="soleil-pupille" cx="100" cy="100" r="27"/><circle class="soleil-reflet" cx="91" cy="91" r="6.5"/><path class="soleil-cercle" d="M178 70C190 120 150 182 92 180C38 178 8 132 22 80C34 36 82 14 128 22" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg></div>
+    <span class="ouv-horizon"></span>
+  </div>
+  <p class="ouverture-nom">Héol Optic</p>
+  <p class="ouverture-ligne">Opticien à domicile</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Héol Optic, accueil">
+      <img src="/assets/images/logo.png" alt="" width="193" height="120">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/le-service" data-libelle="Le service">Le service</a></li><li><a href="/les-montures" data-libelle="Les montures">Les montures</a></li><li><a href="/qui-suis-je" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton bouton--tel" href="tel:+33661533074" aria-label="Appeler 06 61 53 30 74"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span>06 61 53 30 74</span></a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/le-service" class="menu-lien" data-libelle="Le service">Le service</a></li><li style="--i:2"><a href="/les-montures" class="menu-lien" data-libelle="Les montures">Les montures</a></li><li style="--i:3"><a href="/qui-suis-je" class="menu-lien" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-tel"><a class="bouton bouton--tel" href="tel:+33661533074"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>Appeler 06 61 53 30 74</a></p>
+  <p class="menu-horaires">Du lundi au samedi, de 9 h à 20 h, sur rendez-vous</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-plein ouv-404" id="debut">
+  <figure class="media ouv-plein-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/page-404-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/page-404-1280.webp" srcset="/assets/images/grok/page-404-640.webp 640w, /assets/images/grok/page-404-1280.webp 1280w, /assets/images/grok/page-404-1920.webp 1920w, /assets/images/grok/page-404-2560.webp 2560w" sizes="100vw" alt="Un paysage de mer tout flou, comme vu sans lunettes" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur ouv-plein-texte">
+    <h1 class="titre ouv-titre titre-flou" data-anime="gsap" data-effet="titre-flou"><span class="hl"><span class="hero-ligne">Cette page</span></span> <span class="hl"><em class="hero-ligne">n&#39;est pas très nette</em></span></h1>
+    <p class="ouv-p" data-anime="gsap">L&#39;adresse demandée n&#39;existe pas ou plus. Revenez à l&#39;accueil, ou appelez Yoann au 06 61 53 30 74.</p>
+    <p class="actions" data-anime="gsap"><a href="/" class="bouton" data-libelle="Accueil" data-action-principale>Retour à l&#39;accueil</a></p>
+    <p class="hero-info" data-info-cle data-anime="gsap"><svg class="soleil puce-soleil" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><g class="soleil-rayons"><path d="M136.0 100.0L174.0 100.0M137.5 105.9L163.3 110.0M134.2 111.1L170.4 122.9M133.9 117.3L157.1 129.1M129.1 121.2L159.9 143.5M126.9 126.9L145.3 145.3M121.2 129.1L143.5 159.9M117.3 133.9L129.1 157.1M111.1 134.2L122.9 170.4M105.9 137.5L110.0 163.3M100.0 136.0L100.0 174.0M94.1 137.5L90.0 163.3M88.9 134.2L77.1 170.4M82.7 133.9L70.9 157.1M78.8 129.1L56.5 159.9M73.1 126.9L54.7 145.3M70.9 121.2L40.1 143.5M66.1 117.3L42.9 129.1M65.8 111.1L29.6 122.9M62.5 105.9L36.7 110.0M64.0 100.0L26.0 100.0M62.5 94.1L36.7 90.0M65.8 88.9L29.6 77.1M66.1 82.7L42.9 70.9M70.9 78.8L40.1 56.5M73.1 73.1L54.7 54.7M78.8 70.9L56.5 40.1M82.7 66.1L70.9 42.9M88.9 65.8L77.1 29.6M94.1 62.5L90.0 36.7M100.0 64.0L100.0 26.0M105.9 62.5L110.0 36.7M111.1 65.8L122.9 29.6M117.3 66.1L129.1 42.9M121.2 70.9L143.5 40.1M126.9 73.1L145.3 54.7M129.1 78.8L159.9 56.5M133.9 82.7L157.1 70.9M134.2 88.9L170.4 77.1M137.5 94.1L163.3 90.0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></g><circle class="soleil-pupille" cx="100" cy="100" r="27"/><circle class="soleil-reflet" cx="91" cy="91" r="6.5"/></svg><span>Du lundi au samedi, de 9 h à 20 h, sur rendez-vous</span></p>
+  </div>
+  <div class="ouv-badge ouv-badge--verre" data-iris-centre="disque" aria-hidden="true"><svg class="soleil ouv-badge-svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><g class="soleil-rayons"><path d="M170.0 100.0L196.0 100.0M171.4 109.4L188.5 111.6M167.6 118.1L192.7 124.8M166.5 127.6L182.4 134.2M160.6 135.0L183.1 148.0M157.1 143.8L170.8 154.3M149.5 149.5L167.9 167.9M143.8 157.1L154.3 170.8M135.0 160.6L148.0 183.1M127.6 166.5L134.2 182.4M118.1 167.6L124.8 192.7M109.4 171.4L111.6 188.5M100.0 170.0L100.0 196.0M90.6 171.4L88.4 188.5M81.9 167.6L75.2 192.7M72.4 166.5L65.8 182.4M65.0 160.6L52.0 183.1M56.2 157.1L45.7 170.8M50.5 149.5L32.1 167.9M42.9 143.8L29.2 154.3M39.4 135.0L16.9 148.0M33.5 127.6L17.6 134.2M32.4 118.1L7.3 124.8M28.6 109.4L11.5 111.6M30.0 100.0L4.0 100.0M28.6 90.6L11.5 88.4M32.4 81.9L7.3 75.2M33.5 72.4L17.6 65.8M39.4 65.0L16.9 52.0M42.9 56.2L29.2 45.7M50.5 50.5L32.1 32.1M56.2 42.9L45.7 29.2M65.0 39.4L52.0 16.9M72.4 33.5L65.8 17.6M81.9 32.4L75.2 7.3M90.6 28.6L88.4 11.5M100.0 30.0L100.0 4.0M109.4 28.6L111.6 11.5M118.1 32.4L124.8 7.3M127.6 33.5L134.2 17.6M135.0 39.4L148.0 16.9M143.8 42.9L154.3 29.2M149.5 50.5L167.9 32.1M157.1 56.2L170.8 45.7M160.6 65.0L183.1 52.0M166.5 72.4L182.4 65.8M167.6 81.9L192.7 75.2M171.4 90.6L188.5 88.4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></g></svg></div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-haut">
+    <a class="pied-logo" href="/" data-libelle="Accueil" aria-label="Héol Optic, accueil"><img src="/assets/images/logo-clair.png" alt="" width="193" height="120" loading="lazy"></a>
+    <p class="pied-phrase">L&#39;opticien qui vient jusqu&#39;à vous.</p>
+    <a class="bouton bouton--tel" href="tel:+33661533074"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>06 61 53 30 74</a>
+  </div>
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-titre">Du lundi au samedi, de 9 h à 20 h, sur rendez-vous</p>
+      <p>Cap Sizun · Pays de Douarnenez · Haut Pays Bigouden</p>
+      <p><span class="pied-libelle">E-mail :</span> <span class="selection">yoann@heoloptic.fr</span></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/le-service" data-libelle="Le service">Le service</a></li><li><a href="/les-montures" data-libelle="Les montures">Les montures</a></li><li><a href="/qui-suis-je" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Héol Optic</p>
+      <ul>
+        <li><a href="https://www.facebook.com/heoloptic" target="_blank" rel="noopener">Héol Optic sur Facebook</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter</p><p>Politique de confidentialité : à compléter</p><p>Maquette de présentation : formulaires simulés, rien n&#39;est envoyé.</p><p>© Héol Optic</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--tel" href="tel:+33661533074"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>Appeler</a>
+  <a class="bouton bouton--contour" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+</div>
+</body>
+</html>

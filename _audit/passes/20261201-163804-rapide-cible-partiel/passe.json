@@ -1,0 +1,17 @@
+{
+ "id": "20261201-163804-rapide-cible-partiel",
+ "date": "2026-12-01T16:41:22.212Z",
+ "niveau": "rapide",
+ "pages": "/,/le-service,/les-montures,/qui-suis-je,/contact,/404",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "films"
+ ],
+ "version": "1",
+ "echecs": 2,
+ "aRegarder": 5,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

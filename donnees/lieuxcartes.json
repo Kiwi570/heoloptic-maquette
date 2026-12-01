@@ -1,0 +1,5 @@
+[
+  { "titre": "Chez vous", "texte": "Dans votre cuisine, votre salon ou votre jardin : vous essayez vos lunettes dans votre lumière de tous les jours.", "image": "grok/lieu-domicile", "alt": "La porte bleue entrouverte d'une maison en pierre, des hortensias sur le seuil", "sujet": "domicile" },
+  { "titre": "Au travail", "texte": "Sur votre lieu de travail, sur rendez-vous, entre 9 h et 20 h.", "image": "grok/lieu-travail", "alt": "Un bureau clair près d'une grande fenêtre, une paire de lunettes pliée sur un carnet", "sujet": "travail" },
+  { "titre": "En établissement", "texte": "En foyer de vie, en EHPAD ou à l'hôpital, pour les résidents et les patients qui ne peuvent pas se déplacer.", "image": "grok/lieu-etablissement", "alt": "Un salon lumineux de résidence, trois fauteuils vides tournés vers le jardin", "sujet": "etablissement" }
+]

@@ -1,0 +1,2240 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-sombre.png",
+    "role": "logo",
+    "alt": "Héol Optic, opticien à domicile",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "5ada8aa723097ed8",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 10104,
+      "logo-480.webp": 24736
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Héol Optic, opticien à domicile\", sizes: '240px' })"
+  },
+  "accueil-ouverture": {
+    "nom": "accueil-ouverture",
+    "source": "recu/apercu-montures-2.jpg",
+    "role": "section-fond",
+    "alt": "Une paire de lunettes posée sur un poteau de bois, face à la mer au coucher du soleil",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "cbe8071b11b8b00e",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 56%"
+    },
+    "cadrage": "50% 56%",
+    "sujet": {
+      "x": 12.9,
+      "y": 40.7,
+      "l": 75,
+      "h": 33.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.69,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 414,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "accueil-ouverture-640.webp",
+      "accueil-ouverture-960.webp",
+      "accueil-ouverture-1280.webp",
+      "accueil-ouverture-1600.webp",
+      "accueil-ouverture-mobile-640.webp",
+      "accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "accueil-ouverture-640.webp": 32398,
+      "accueil-ouverture-960.webp": 58260,
+      "accueil-ouverture-1280.webp": 87832,
+      "accueil-ouverture-1600.webp": 109926,
+      "accueil-ouverture-mobile-640.webp": 41356,
+      "accueil-ouverture-mobile-1080.webp": 82618
+    },
+    "media": "c.media({ nom: 'accueil-ouverture', alt: \"Une paire de lunettes posée sur un poteau de bois, face à la mer au coucher du soleil\", cadrage: '50% 56%', cadrageMobile: '50% 56%', sizes: '100vw' })"
+  },
+  "yoann-camion": {
+    "nom": "yoann-camion",
+    "source": "recu/opticien-domicile.jpg",
+    "role": "galerie",
+    "alt": "Yoann Garnier devant son camion Héol Optic, sur le port d'Audierne, une mallette de montures à la main",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7fe3df1676d55a2a",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "40% 45%",
+    "sujet": {
+      "x": 29.5,
+      "y": 22.6,
+      "l": 18.3,
+      "h": 74.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "yoann-camion-640.webp",
+      "yoann-camion-960.webp",
+      "yoann-camion-1280.webp",
+      "yoann-camion-1600.webp",
+      "yoann-camion-mobile-640.webp",
+      "yoann-camion-mobile-1080.webp"
+    ],
+    "poids": {
+      "yoann-camion-640.webp": 39936,
+      "yoann-camion-960.webp": 81112,
+      "yoann-camion-1280.webp": 135346,
+      "yoann-camion-1600.webp": 192014,
+      "yoann-camion-mobile-640.webp": 61456,
+      "yoann-camion-mobile-1080.webp": 130768
+    },
+    "media": "c.media({ nom: 'yoann-camion', alt: \"Yoann Garnier devant son camion Héol Optic, sur le port d'Audierne, une mallette de montures à la main\", cadrage: '40% 45%', cadrageMobile: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "yoann-portrait": {
+    "nom": "yoann-portrait",
+    "source": "recu/yoann-garnier-opticien-audierne.jpg",
+    "role": "portrait",
+    "alt": "Portrait de Yoann Garnier, opticien diplômé",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e69d940c4c647511",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 94.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 167,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "yoann-portrait-480.webp",
+      "yoann-portrait-800.webp",
+      "yoann-portrait-1200.webp"
+    ],
+    "poids": {
+      "yoann-portrait-480.webp": 19292,
+      "yoann-portrait-800.webp": 44626,
+      "yoann-portrait-1200.webp": 80596
+    },
+    "media": "c.media({ nom: 'yoann-portrait', alt: \"Portrait de Yoann Garnier, opticien diplômé\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "montures-ouverture": {
+    "nom": "montures-ouverture",
+    "source": "recu/apercu-montures-4.jpg",
+    "role": "section-fond",
+    "alt": "Plusieurs paires de lunettes posées sur un rocher, entre les herbes et les piquets de bois, à la lumière du soir",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "df9e10893510fd4a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 60%"
+    },
+    "cadrage": "52% 66%",
+    "sujet": {
+      "x": 27.2,
+      "y": 36.8,
+      "l": 55.1,
+      "h": 57.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 57,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "montures-ouverture-640.webp",
+      "montures-ouverture-1280.webp",
+      "montures-ouverture-1920.webp",
+      "montures-ouverture-2560.webp",
+      "montures-ouverture-mobile-640.webp",
+      "montures-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "montures-ouverture-640.webp": 49726,
+      "montures-ouverture-1280.webp": 129870,
+      "montures-ouverture-1920.webp": 212876,
+      "montures-ouverture-2560.webp": 290756,
+      "montures-ouverture-mobile-640.webp": 72762,
+      "montures-ouverture-mobile-1080.webp": 133864
+    },
+    "media": "c.media({ nom: 'montures-ouverture', alt: \"Plusieurs paires de lunettes posées sur un rocher, entre les herbes et les piquets de bois, à la lumière du soir\", cadrage: '52% 66%', cadrageMobile: '50% 60%', sizes: '100vw' })"
+  },
+  "mallette": {
+    "nom": "mallette",
+    "source": "recu/lunette-origine-france-garantie.jpg",
+    "role": "section-fond",
+    "alt": "Le plateau de la mallette de Yoann, des dizaines de montures rangées dans leurs cases",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8e5f9eb09e18d7fd",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280,
+      1672
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 8.2,
+      "y": 15.7,
+      "l": 73.7,
+      "h": 78
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1672,
+      "height": 1254,
+      "source": [
+        1672,
+        1254
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "mallette-640.webp",
+      "mallette-1280.webp",
+      "mallette-1672.webp",
+      "mallette-mobile-640.webp"
+    ],
+    "poids": {
+      "mallette-640.webp": 45040,
+      "mallette-1280.webp": 109274,
+      "mallette-1672.webp": 164170,
+      "mallette-mobile-640.webp": 65050
+    },
+    "media": "c.media({ nom: 'mallette', alt: \"Le plateau de la mallette de Yoann, des dizaines de montures rangées dans leurs cases\", cadrageMobile: '50% 50%', sizes: '100vw' })"
+  },
+  "reglage": {
+    "nom": "reglage",
+    "source": "recu/reglage-reparation-lunette.jpg",
+    "role": "vignette",
+    "alt": "Une monture écaille et les pinces de réglage de l'opticien sur un plan de travail en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5bfac59d5da0bcaf",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "53% 55%",
+    "sujet": {
+      "x": 27.5,
+      "y": 41.1,
+      "l": 56.4,
+      "h": 33
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1672,
+      "height": 1254,
+      "source": [
+        1672,
+        1254
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "reglage-640.webp",
+      "reglage-960.webp",
+      "reglage-1280.webp"
+    ],
+    "poids": {
+      "reglage-640.webp": 23876,
+      "reglage-960.webp": 41112,
+      "reglage-1280.webp": 62136
+    },
+    "media": "c.media({ nom: 'reglage', alt: \"Une monture écaille et les pinces de réglage de l'opticien sur un plan de travail en bois\", cadrage: '53% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "montures-yeux-doux": {
+    "nom": "montures-yeux-doux",
+    "source": "recu/apercu-montures-3.jpg",
+    "role": "produit",
+    "alt": "Montures Les Yeux Doux posées autour de leur étui, sur une table en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e0eba9df53a04419",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 5.3,
+      "y": 9.2,
+      "l": 76.4,
+      "h": 86.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 12,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "montures-yeux-doux-640.webp",
+      "montures-yeux-doux-960.webp",
+      "montures-yeux-doux-1280.webp"
+    ],
+    "poids": {
+      "montures-yeux-doux-640.webp": 37326,
+      "montures-yeux-doux-960.webp": 77366,
+      "montures-yeux-doux-1280.webp": 125450
+    },
+    "media": "c.media({ nom: 'montures-yeux-doux', alt: \"Montures Les Yeux Doux posées autour de leur étui, sur une table en bois\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "montures-armor-lux": {
+    "nom": "montures-armor-lux",
+    "source": "recu/apercu-montures-9-net.jpg",
+    "role": "produit",
+    "alt": "Une monture rouge Armor Lux, fabriquée en France, posée sur des filets de pêche bleus au port",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "759704ab86fd6022",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      940
+    ],
+    "mobile": null,
+    "cadrage": "53% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 940,
+      "height": 627,
+      "source": [
+        940,
+        636
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "940 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "montures-armor-lux-640.webp",
+      "montures-armor-lux-940.webp"
+    ],
+    "poids": {
+      "montures-armor-lux-640.webp": 37384,
+      "montures-armor-lux-940.webp": 63800
+    },
+    "media": "c.media({ nom: 'montures-armor-lux', alt: \"Une monture rouge Armor Lux, fabriquée en France, posée sur des filets de pêche bleus au port\", cadrage: '53% 57%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "montures-filets": {
+    "nom": "montures-filets",
+    "source": "recu/apercu-montures-6-net.jpg",
+    "role": "produit",
+    "alt": "Deux montures posées sur des filets de pêche, avec le port et les maisons en arrière-plan",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c6560da61d8f4037",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      940
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 7.8,
+      "l": 100,
+      "h": 87.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 9,
+      "width": 940,
+      "height": 627,
+      "source": [
+        940,
+        636
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "940 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "montures-filets-640.webp",
+      "montures-filets-940.webp"
+    ],
+    "poids": {
+      "montures-filets-640.webp": 54470,
+      "montures-filets-940.webp": 102166
+    },
+    "media": "c.media({ nom: 'montures-filets', alt: \"Deux montures posées sur des filets de pêche, avec le port et les maisons en arrière-plan\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "montures-sport": {
+    "nom": "montures-sport",
+    "source": "recu/apercu-montures-7-net.jpg",
+    "role": "produit",
+    "alt": "Un masque de plongée à la vue posé sur les rochers, la mer et des îlots au loin",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "be90137244d3878b",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      940
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 940,
+      "height": 627,
+      "source": [
+        940,
+        636
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "940 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "montures-sport-640.webp",
+      "montures-sport-940.webp"
+    ],
+    "poids": {
+      "montures-sport-640.webp": 37940,
+      "montures-sport-940.webp": 73742
+    },
+    "media": "c.media({ nom: 'montures-sport', alt: \"Un masque de plongée à la vue posé sur les rochers, la mer et des îlots au loin\", cadrage: '47% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "montures-enfants": {
+    "nom": "montures-enfants",
+    "source": "recu/apercu-montures-8-net.jpg",
+    "role": "produit",
+    "alt": "Deux peluches qui portent des lunettes d'enfant, une paire de vue bleue et une paire de soleil",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c1b5cd9247da9710",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      940
+    ],
+    "mobile": null,
+    "cadrage": "52% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 940,
+      "height": 627,
+      "source": [
+        940,
+        636
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "940 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "montures-enfants-640.webp",
+      "montures-enfants-940.webp"
+    ],
+    "poids": {
+      "montures-enfants-640.webp": 33440,
+      "montures-enfants-940.webp": 61540
+    },
+    "media": "c.media({ nom: 'montures-enfants', alt: \"Deux peluches qui portent des lunettes d'enfant, une paire de vue bleue et une paire de soleil\", cadrage: '52% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "montures-etui": {
+    "nom": "montures-etui",
+    "source": "recu/apercu-montures-10-net.jpg",
+    "role": "produit",
+    "alt": "Plusieurs montures autour d'un étui noir ouvert, sur une table en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9f56ee7dac39773f",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      940
+    ],
+    "mobile": null,
+    "cadrage": "58% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 90.6,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 940,
+      "height": 627,
+      "source": [
+        940,
+        636
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "940 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "montures-etui-640.webp",
+      "montures-etui-940.webp"
+    ],
+    "poids": {
+      "montures-etui-640.webp": 49162,
+      "montures-etui-940.webp": 112408
+    },
+    "media": "c.media({ nom: 'montures-etui', alt: \"Plusieurs montures autour d'un étui noir ouvert, sur une table en bois\", cadrage: '58% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "montures-soleil": {
+    "nom": "montures-soleil",
+    "source": "recu/apercu-montures.jpg",
+    "role": "galerie",
+    "alt": "Un présentoir en bois avec trois paires de lunettes de soleil",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c78fed3467acafb6",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 27.1,
+      "y": 26.3,
+      "l": 47,
+      "h": 58
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 63,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "montures-soleil-640.webp",
+      "montures-soleil-960.webp",
+      "montures-soleil-1200.webp"
+    ],
+    "poids": {
+      "montures-soleil-640.webp": 43178,
+      "montures-soleil-960.webp": 77114,
+      "montures-soleil-1200.webp": 104514
+    },
+    "media": "c.media({ nom: 'montures-soleil', alt: \"Un présentoir en bois avec trois paires de lunettes de soleil\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "montures-poteau": {
+    "nom": "montures-poteau",
+    "source": "recu/apercu-montures-2.jpg",
+    "role": "produit",
+    "alt": "Une paire de lunettes posée sur un poteau de bois, face à la mer au coucher du soleil",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "897f74d98115401b",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 56%",
+    "sujet": {
+      "x": 22.2,
+      "y": 40.7,
+      "l": 56.3,
+      "h": 33.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.69,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 192,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "montures-poteau-640.webp",
+      "montures-poteau-960.webp",
+      "montures-poteau-1280.webp"
+    ],
+    "poids": {
+      "montures-poteau-640.webp": 23342,
+      "montures-poteau-960.webp": 44472,
+      "montures-poteau-1280.webp": 66892
+    },
+    "media": "c.media({ nom: 'montures-poteau', alt: \"Une paire de lunettes posée sur un poteau de bois, face à la mer au coucher du soleil\", cadrage: '50% 56%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "montures-rocher": {
+    "nom": "montures-rocher",
+    "source": "recu/apercu-montures-4.jpg",
+    "role": "produit",
+    "alt": "Plusieurs paires de lunettes posées sur un rocher, entre les herbes, à la lumière du soir",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "84543c90315cf27c",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 22.1,
+      "y": 35.3,
+      "l": 62,
+      "h": 48.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 152,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "montures-rocher-640.webp",
+      "montures-rocher-960.webp",
+      "montures-rocher-1280.webp"
+    ],
+    "poids": {
+      "montures-rocher-640.webp": 58632,
+      "montures-rocher-960.webp": 104678,
+      "montures-rocher-1280.webp": 148940
+    },
+    "media": "c.media({ nom: 'montures-rocher', alt: \"Plusieurs paires de lunettes posées sur un rocher, entre les herbes, à la lumière du soir\", cadrage: '50% 58%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "camion-blague": {
+    "nom": "camion-blague",
+    "source": "recu/opticien-audierne.jpg",
+    "role": "vignette",
+    "alt": "L'arrière du camion Héol Optic au port : « Si vous n'arrivez pas à lire jusqu'au bout, c'est qu'il est temps de prendre rendez-vous »",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6be5d9871020ed29",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 26.6,
+      "y": 28.2,
+      "l": 70.2,
+      "h": 71.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 512,
+      "top": 0,
+      "width": 1216,
+      "height": 684,
+      "source": [
+        2000,
+        684
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "camion-blague-640.webp",
+      "camion-blague-960.webp"
+    ],
+    "poids": {
+      "camion-blague-640.webp": 29350,
+      "camion-blague-960.webp": 50312
+    },
+    "media": "c.media({ nom: 'camion-blague', alt: \"L'arrière du camion Héol Optic au port : « Si vous n'arrivez pas à lire jusqu'au bout, c'est qu'il est temps de prendre rendez-vous »\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "presse-ouest-france": {
+    "nom": "presse-ouest-france",
+    "source": "recu/ouest-france-opticien-domicile.jpg",
+    "role": "vignette",
+    "alt": "Article d'Ouest-France : l'opticien Yoann Garnier se déplace à domicile avec plus de 300 montures",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "08a8ff292c01d6c3",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      960,
+      1240
+    ],
+    "mobile": null,
+    "cadrage": "50% 0%",
+    "sujet": {
+      "x": 59,
+      "y": 19.2,
+      "l": 28.1,
+      "h": 29.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1240,
+      "height": 1653,
+      "source": [
+        1240,
+        1755
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1240 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "presse-ouest-france-480.webp",
+      "presse-ouest-france-960.webp",
+      "presse-ouest-france-1240.webp"
+    ],
+    "poids": {
+      "presse-ouest-france-480.webp": 40742,
+      "presse-ouest-france-960.webp": 110776,
+      "presse-ouest-france-1240.webp": 152932
+    },
+    "media": "c.media({ nom: 'presse-ouest-france', alt: \"Article d'Ouest-France : l'opticien Yoann Garnier se déplace à domicile avec plus de 300 montures\", cadrage: '50% 0%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "presse-ile-de-sein": {
+    "nom": "presse-ile-de-sein",
+    "source": "recu/opticien-mobile.png",
+    "role": "vignette",
+    "alt": "Article d'Ouest-France : un opticien fait des visites à domicile sur l'île de Sein",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "80cad93e37dbd50a",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      542
+    ],
+    "mobile": null,
+    "cadrage": "50% 0%",
+    "sujet": {
+      "x": 41.4,
+      "y": 24.8,
+      "l": 15.9,
+      "h": 25.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 542,
+      "height": 723,
+      "source": [
+        542,
+        767
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "542 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "presse-ile-de-sein-480.webp",
+      "presse-ile-de-sein-542.webp"
+    ],
+    "poids": {
+      "presse-ile-de-sein-480.webp": 38044,
+      "presse-ile-de-sein-542.webp": 46528
+    },
+    "media": "c.media({ nom: 'presse-ile-de-sein', alt: \"Article d'Ouest-France : un opticien fait des visites à domicile sur l'île de Sein\", cadrage: '50% 0%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "presse-audierne": {
+    "nom": "presse-audierne",
+    "source": "recu/opticien-audierne-2.jpg",
+    "role": "vignette",
+    "alt": "Page du magazine de la commune d'Audierne qui présente Héol Optic",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "30789860b92ee653",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      703
+    ],
+    "mobile": null,
+    "cadrage": "50% 0%",
+    "sujet": {
+      "x": 55.8,
+      "y": 22.7,
+      "l": 23.3,
+      "h": 18.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 703,
+      "height": 937,
+      "source": [
+        703,
+        984
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "703 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "presse-audierne-480.webp",
+      "presse-audierne-703.webp"
+    ],
+    "poids": {
+      "presse-audierne-480.webp": 57994,
+      "presse-audierne-703.webp": 107534
+    },
+    "media": "c.media({ nom: 'presse-audierne', alt: \"Page du magazine de la commune d'Audierne qui présente Héol Optic\", cadrage: '50% 0%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "grok/service-ouverture": {
+    "nom": "grok/service-ouverture",
+    "source": "recu/grok/service-ouverture.jpg",
+    "role": "section-fond",
+    "alt": "Une table de cuisine au soleil devant une fenêtre ouverte sur la mer, un étui à lunettes et une tasse de thé",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "d3c94a985aa37710",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "32% 52%"
+    },
+    "cadrage": "67% 51%",
+    "sujet": {
+      "x": 31.3,
+      "y": 0,
+      "l": 68.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.73,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/service-ouverture-640.webp",
+      "grok/service-ouverture-1280.webp",
+      "grok/service-ouverture-1920.webp",
+      "grok/service-ouverture-2560.webp",
+      "grok/service-ouverture-mobile-640.webp",
+      "grok/service-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/service-ouverture-640.webp": 26198,
+      "grok/service-ouverture-1280.webp": 88934,
+      "grok/service-ouverture-1920.webp": 163680,
+      "grok/service-ouverture-2560.webp": 238614,
+      "grok/service-ouverture-mobile-640.webp": 97414,
+      "grok/service-ouverture-mobile-1080.webp": 211636
+    },
+    "media": "c.media({ nom: 'grok/service-ouverture', alt: \"Une table de cuisine au soleil devant une fenêtre ouverte sur la mer, un étui à lunettes et une tasse de thé\", cadrage: '67% 51%', cadrageMobile: '32% 52%', sizes: '100vw' })"
+  },
+  "grok/contact-ouverture": {
+    "nom": "grok/contact-ouverture",
+    "source": "recu/grok/contact-ouverture.jpg",
+    "role": "section-fond",
+    "alt": "Une petite route de campagne entre des murets de pierre sèche, vers la mer, au soleil couchant",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "ee8f66269e4bb089",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "51% 54%"
+    },
+    "cadrage": "48% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-ouverture-640.webp",
+      "grok/contact-ouverture-1280.webp",
+      "grok/contact-ouverture-1920.webp",
+      "grok/contact-ouverture-2560.webp",
+      "grok/contact-ouverture-mobile-640.webp",
+      "grok/contact-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/contact-ouverture-640.webp": 41980,
+      "grok/contact-ouverture-1280.webp": 152906,
+      "grok/contact-ouverture-1920.webp": 260086,
+      "grok/contact-ouverture-2560.webp": 291522,
+      "grok/contact-ouverture-mobile-640.webp": 131938,
+      "grok/contact-ouverture-mobile-1080.webp": 295700
+    },
+    "media": "c.media({ nom: 'grok/contact-ouverture', alt: \"Une petite route de campagne entre des murets de pierre sèche, vers la mer, au soleil couchant\", cadrage: '48% 53%', cadrageMobile: '51% 54%', sizes: '100vw' })"
+  },
+  "grok/accueil-essai": {
+    "nom": "grok/accueil-essai",
+    "source": "recu/grok/accueil-essai.jpg",
+    "role": "galerie",
+    "alt": "Les mains de l'opticien déplient une paire de lunettes sur une table de cuisine, près d'une fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d614e7b47aeddd83",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "41% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-essai-1024.webp",
+      "grok/accueil-essai-1168.webp",
+      "grok/accueil-essai-1600.webp"
+    ],
+    "poids": {
+      "grok/accueil-essai-1024.webp": 135770,
+      "grok/accueil-essai-1168.webp": 164100,
+      "grok/accueil-essai-1600.webp": 227358
+    },
+    "media": "c.media({ nom: 'grok/accueil-essai', alt: \"Les mains de l'opticien déplient une paire de lunettes sur une table de cuisine, près d'une fenêtre\", cadrage: '41% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/lieu-domicile": {
+    "nom": "grok/lieu-domicile",
+    "source": "recu/grok/lieu-domicile.jpg",
+    "role": "vignette",
+    "alt": "La porte bleue entrouverte d'une maison en pierre, des hortensias sur le seuil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "09e6e99c969bab54",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "55% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 192,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/lieu-domicile-640.webp",
+      "grok/lieu-domicile-800.webp"
+    ],
+    "poids": {
+      "grok/lieu-domicile-640.webp": 72190,
+      "grok/lieu-domicile-800.webp": 109510
+    },
+    "media": "c.media({ nom: 'grok/lieu-domicile', alt: \"La porte bleue entrouverte d'une maison en pierre, des hortensias sur le seuil\", cadrage: '55% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/lieu-travail": {
+    "nom": "grok/lieu-travail",
+    "source": "recu/grok/lieu-travail.jpg",
+    "role": "vignette",
+    "alt": "Un bureau clair près d'une grande fenêtre, une paire de lunettes pliée sur un carnet",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d28440c6d71b2a4c",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 131,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/lieu-travail-640.webp",
+      "grok/lieu-travail-800.webp"
+    ],
+    "poids": {
+      "grok/lieu-travail-640.webp": 42390,
+      "grok/lieu-travail-800.webp": 61570
+    },
+    "media": "c.media({ nom: 'grok/lieu-travail', alt: \"Un bureau clair près d'une grande fenêtre, une paire de lunettes pliée sur un carnet\", cadrage: '50% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/lieu-etablissement": {
+    "nom": "grok/lieu-etablissement",
+    "source": "recu/grok/lieu-etablissement.jpg",
+    "role": "vignette",
+    "alt": "Un salon lumineux de résidence, trois fauteuils vides tournés vers le jardin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b33c634ca4d6461a",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 39%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 79,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/lieu-etablissement-640.webp",
+      "grok/lieu-etablissement-800.webp"
+    ],
+    "poids": {
+      "grok/lieu-etablissement-640.webp": 46896,
+      "grok/lieu-etablissement-800.webp": 73612
+    },
+    "media": "c.media({ nom: 'grok/lieu-etablissement', alt: \"Un salon lumineux de résidence, trois fauteuils vides tournés vers le jardin\", cadrage: '50% 39%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/service-verres": {
+    "nom": "grok/service-verres",
+    "source": "recu/grok/service-verres.jpg",
+    "role": "vignette",
+    "alt": "Un verre de lunettes posé sur un rocher : à travers lui, l'horizon est net, le reste est flou",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "8e85faf51d5e64c6",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "51% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 192,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/service-verres-640.webp",
+      "grok/service-verres-800.webp"
+    ],
+    "poids": {
+      "grok/service-verres-640.webp": 36202,
+      "grok/service-verres-800.webp": 50818
+    },
+    "media": "c.media({ nom: 'grok/service-verres', alt: \"Un verre de lunettes posé sur un rocher : à travers lui, l'horizon est net, le reste est flou\", cadrage: '51% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/service-lentilles": {
+    "nom": "grok/service-lentilles",
+    "source": "recu/grok/service-lentilles.jpg",
+    "role": "vignette",
+    "alt": "Un étui à lentilles et un flacon blanc sur une étagère de salle de bain, au soleil du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0b18cdfce32c01fc",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "51% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 192,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/service-lentilles-640.webp",
+      "grok/service-lentilles-800.webp"
+    ],
+    "poids": {
+      "grok/service-lentilles-640.webp": 46308,
+      "grok/service-lentilles-800.webp": 65924
+    },
+    "media": "c.media({ nom: 'grok/service-lentilles', alt: \"Un étui à lentilles et un flacon blanc sur une étagère de salle de bain, au soleil du matin\", cadrage: '51% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/service-basse-vision": {
+    "nom": "grok/service-basse-vision",
+    "source": "recu/grok/service-basse-vision.jpg",
+    "role": "vignette",
+    "alt": "Une grande loupe à manche en bois posée sur une nappe en lin, près d'une fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d358c837b85ed238",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 2,
+      "top": 0,
+      "width": 1211,
+      "height": 908,
+      "source": [
+        1320,
+        908
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/service-basse-vision-640.webp",
+      "grok/service-basse-vision-800.webp"
+    ],
+    "poids": {
+      "grok/service-basse-vision-640.webp": 76594,
+      "grok/service-basse-vision-800.webp": 107960
+    },
+    "media": "c.media({ nom: 'grok/service-basse-vision', alt: \"Une grande loupe à manche en bois posée sur une nappe en lin, près d'une fenêtre\", cadrage: '50% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/etape-suivi": {
+    "nom": "grok/etape-suivi",
+    "source": "recu/grok/etape-suivi.jpg",
+    "role": "vignette",
+    "alt": "Un étui ouvert avec une paire de lunettes, une chiffonnette et un petit tournevis sur un rebord de fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5d04f099af9af786",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 96,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/etape-suivi-640.webp",
+      "grok/etape-suivi-800.webp"
+    ],
+    "poids": {
+      "grok/etape-suivi-640.webp": 39762,
+      "grok/etape-suivi-800.webp": 56768
+    },
+    "media": "c.media({ nom: 'grok/etape-suivi', alt: \"Un étui ouvert avec une paire de lunettes, une chiffonnette et un petit tournevis sur un rebord de fenêtre\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "section-fond",
+    "alt": "Un paysage de mer tout flou, comme vu sans lunettes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "90a02fb5dfb767dd",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 41%"
+    },
+    "cadrage": "48% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-2560.webp",
+      "grok/page-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 12412,
+      "grok/page-404-1280.webp": 31642,
+      "grok/page-404-1920.webp": 54378,
+      "grok/page-404-2560.webp": 79726,
+      "grok/page-404-mobile-640.webp": 19338
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Un paysage de mer tout flou, comme vu sans lunettes\", cadrage: '48% 41%', cadrageMobile: '50% 41%', sizes: '100vw' })"
+  }
+}

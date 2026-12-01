@@ -1,0 +1,25 @@
+[
+ {
+  "nom": "Armor Lux",
+  "texte": "Une nouvelle gamme de montures, fabriquée en France.",
+  "image": "montures-armor-lux",
+  "alt": "Une monture rouge Armor Lux, fabriquée en France, posée sur des filets de pêche bleus au port"
+ },
+ {
+  "nom": "Les Yeux Doux",
+  "texte": "Dans la mallette, à essayer chez vous.",
+  "image": "montures-yeux-doux",
+  "alt": "Montures Les Yeux Doux posées autour de leur étui, sur une table en bois"
+ },
+ {
+  "nom": "William Morris",
+  "texte": "Dans la mallette, à essayer chez vous, comme cette monture posée face à la mer.",
+  "image": "montures-poteau",
+  "alt": "Une paire de lunettes William Morris posée sur un poteau de bois, face à la mer au coucher du soleil"
+ },
+ {
+  "nom": "Solaires reconditionnées",
+  "texte": "Des lunettes de soleil reconditionnées : une seconde vie pour des montures qui existent déjà.",
+  "image": null
+ }
+]

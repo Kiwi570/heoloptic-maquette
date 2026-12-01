@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Heol Optic · trois directions</title>
+<style>
+@font-face{font-family:Fraunces;src:url(fraunces-latin-full-normal.woff2) format("woff2");font-weight:100 900;font-style:normal}
+@font-face{font-family:Fraunces;src:url(fraunces-latin-full-italic.woff2) format("woff2");font-weight:100 900;font-style:italic}
+@font-face{font-family:Atkinson;src:url(atkinson-hyperlegible-next-latin-wght-normal.woff2) format("woff2");font-weight:200 800}
+@font-face{font-family:BigShoulders;src:url(big-shoulders-display-latin-wght-normal.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:Gloock;src:url(gloock-latin-400-normal.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Atkinson,system-ui,sans-serif;background:#e9e6df;color:#1b1b1b;padding:36px;width:1900px}
+h1{font-family:Atkinson;font-weight:700;font-size:26px;letter-spacing:-.01em}
+.sous{color:#555;font-size:16px;margin:6px 0 28px}
+.grille{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.dir{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.tete{padding:22px 26px 16px}
+.tete .n{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#777}
+.tete h2{font-size:26px;margin-top:4px;font-weight:700}
+.tete .reco{display:inline-block;margin-left:8px;font-size:12px;background:#13293A;color:#fff;border-radius:99px;padding:3px 10px;vertical-align:middle;letter-spacing:.04em}
+.tete p{font-size:15px;color:#444;margin-top:8px;line-height:1.45}
+.ecran{position:relative;height:340px;margin:0 26px;border-radius:12px;overflow:hidden}
+.pal{display:flex;gap:8px;padding:18px 26px 4px}
+.pal div{flex:1;border-radius:10px;height:66px;padding:8px;font-size:11.5px;font-weight:700;display:flex;flex-direction:column;justify-content:flex-end;line-height:1.25}
+.typo{padding:14px 26px 4px}
+.typo .t{font-size:34px;line-height:1.05}
+.typo .c{font-size:13px;color:#666;margin-top:6px}
+ul{padding:12px 26px 24px 44px;font-size:14.5px;line-height:1.5;color:#333}
+li{margin:3px 0}
+li b{color:#111}
+/* A */
+.a .ecran{background:#F6F0E4}
+.a .ciel{position:absolute;right:0;top:0;width:52%;height:100%;background:linear-gradient(180deg,#f8d9a0 0%,#f3c27a 42%,#9fc4cf 43%,#3f7f96 70%,#1f5873 100%);border-radius:0 12px 12px 0;overflow:hidden}
+.a .soleil{position:absolute;left:50%;top:41%;width:118px;height:118px;margin:-59px;border-radius:50%;background:radial-gradient(circle at 40% 38%,#fff3cf,#F58A3F 62%,#e59a22);box-shadow:0 0 0 7px rgba(255,255,255,.55),0 0 50px rgba(242,179,61,.7)}
+.a .flou{position:absolute;inset:0;backdrop-filter:none}
+.a .txt{position:absolute;left:26px;top:38px;width:46%}
+.a .sur{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#1F6E8C}
+.a h3{font-family:Fraunces;font-variation-settings:"SOFT" 100,"opsz" 96;font-weight:560;font-size:37px;line-height:1.02;color:#13293A;margin-top:10px;letter-spacing:-.01em}
+.a h3 em{font-style:italic;color:#1F6E8C;font-weight:480;background:linear-gradient(transparent 70%,rgba(245,138,63,.55) 70%,rgba(245,138,63,.55) 90%,transparent 90%)}
+.a .p{font-size:12.5px;color:#3b4a55;margin-top:12px;line-height:1.45}
+.a .btn{display:inline-block;margin-top:14px;background:#F58A3F;color:#13293A;font-weight:800;font-size:13px;border-radius:99px;padding:9px 16px}
+.a .btn2{display:inline-block;margin-left:6px;border:2px solid #13293A;color:#13293A;font-weight:700;font-size:12px;border-radius:99px;padding:7px 13px}
+.a .info{position:absolute;left:26px;bottom:18px;font-size:11.5px;color:#13293A;font-weight:700}
+/* B */
+.b .ecran{background:#111315}
+.b .faisceau{position:absolute;left:62%;top:30%;width:900px;height:900px;margin:-450px;background:conic-gradient(from 230deg,transparent 0deg,rgba(255,211,78,.42) 14deg,rgba(255,211,78,.05) 30deg,transparent 34deg);border-radius:50%}
+.b .phare{position:absolute;left:62%;top:30%;width:22px;height:22px;margin:-11px;border-radius:50%;background:#FF914C;box-shadow:0 0 40px 12px rgba(255,211,78,.6)}
+.b .mer{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,#123247,#111315)}
+.b h3{position:absolute;left:26px;top:58px;font-family:BigShoulders;font-weight:800;font-size:58px;line-height:.9;color:#EEF2F0;text-transform:uppercase;letter-spacing:.005em}
+.b h3 span{color:#FF914C}
+.b .btn{position:absolute;left:26px;bottom:26px;background:#FF914C;color:#111315;font-weight:800;font-size:13px;border-radius:6px;padding:10px 16px;text-transform:uppercase;letter-spacing:.06em}
+.b .info{position:absolute;right:22px;bottom:30px;font-size:11.5px;color:#cfd8dc;font-weight:700}
+/* C */
+.c .ecran{background:#FBFAF7}
+.c .rayures{position:absolute;right:0;top:0;bottom:0;width:44%;background:repeating-linear-gradient(180deg,#14213D 0 9px,#FBFAF7 9px 22px)}
+.c .rond{position:absolute;right:22%;top:50%;width:150px;height:150px;margin:-75px;border-radius:50%;background:#FBFAF7;border:3px solid #14213D}
+.c .rond2{position:absolute;right:calc(22% - 132px);top:50%;width:150px;height:150px;margin:-75px;border-radius:50%;background:#FBFAF7;border:3px solid #14213D}
+.c .pont{position:absolute;right:calc(22% + 6px);top:calc(50% - 10px);width:12px;height:12px;border-top:3px solid #14213D;border-radius:50% 50% 0 0}
+.c h3{position:absolute;left:26px;top:52px;width:52%;font-family:Gloock;font-size:40px;line-height:1.02;color:#14213D}
+.c h3 i{color:#C8342B;font-style:normal}
+.c .p{position:absolute;left:26px;top:200px;width:46%;font-size:12.5px;color:#3c4659;line-height:1.45}
+.c .btn{position:absolute;left:26px;bottom:26px;background:#C8342B;color:#fff;font-weight:800;font-size:13px;border-radius:4px;padding:10px 16px}
+</style>
+</head>
+<body>
+<h1>Héol Optic · trois directions pour la maquette</h1>
+<p class="sous">Opticien à domicile dans le Cap Sizun, le Pays de Douarnenez et le Haut Pays Bigouden. Les trois gardent la même police de texte : Atkinson Hyperlegible, dessinée pour les personnes qui voient mal (beaucoup de clients de Yoann). Esquisses de premier écran avec les vraies photos du site, à titre indicatif.</p>
+<div class="grille">
+
+<section class="dir a">
+  <div class="tete"><div class="n">Direction A</div><h2>Héol, le soleil du Cap <span class="reco">Recommandée</span></h2>
+  <p>Héol veut dire « soleil » en breton, et le logo est un soleil-œil. Clair, chaleureux, très lisible : sable, encre marine et l’orange du camion. Les vraies photos de Yoann (montures posées face à la mer) en grand.</p></div>
+  <div class="ecran">
+    <div class="ciel" style="background:url(a.jpg) 50% 50%/cover"><div class="soleil" style="background:transparent;box-shadow:0 0 0 6px #F58A3F,0 0 0 2000px rgba(246,240,228,.18);left:58%;top:52%;width:150px;height:150px;margin:-75px"></div></div>
+    <div class="txt"><div class="sur">Opticien à domicile · Cap Sizun</div>
+      <h3>L’opticien qui vient <em>jusqu’à vous</em></h3>
+      <p class="p">Lunettes, verres et lentilles chez vous, au travail ou en EHPAD.</p>
+      <span class="btn">06 61 53 30 74</span><span class="btn2">Rendez-vous</span></div>
+    <div class="info">Déplacement gratuit · lun.–sam. 9 h–20 h</div>
+  </div>
+  <div class="pal">
+    <div style="background:#F6F0E4;color:#13293A;border:1px solid #e2d9c6">Sable<br>#F6F0E4<br>fond</div>
+    <div style="background:#EDE4D3;color:#13293A">Sable foncé<br>#EDE4D3<br>rythme</div>
+    <div style="background:#13293A;color:#F6F0E4">Encre marine<br>#13293A<br>bandes, texte</div>
+    <div style="background:#1F6E8C;color:#fff">Bleu mer<br>#1F6E8C<br>mot du titre</div>
+    <div style="background:#F58A3F;color:#13293A">Orange Héol<br>#F58A3F<br>boutons 6,1:1</div>
+  </div>
+  <div class="typo"><div class="t" style="font-family:Fraunces;font-variation-settings:'SOFT' 100,'opsz' 72;font-weight:560;color:#13293A">Tout le magasin, <i style="color:#1F6E8C;font-weight:460">chez vous</i></div>
+  <div class="c">Titres : Fraunces (empattements doux, mot clé en italique) · Texte : Atkinson Hyperlegible, 18 px</div></div>
+  <ul>
+    <li><b>Intro :</b> le soleil-œil du logo se lève sur la ligne de la mer, le titre passe du flou au net, puis le soleil devient le verre posé sur la photo.</li>
+    <li><b>Effets propres :</b> verre correcteur (la photo est nette à travers le verre, puis partout au défilement) ; photos qui font la mise au point ; la blague du camion (« Si vous n’arrivez pas à lire jusqu’au bout… ») en lettres de plus en plus petites, pour l’appel final ; la tournée de Yoann qui se dessine sur la carte du Cap.</li>
+    <li><b>Voile :</b> vague (la mer), sable et soleil.</li>
+    <li><b>Niveau visé :</b> Agence AE et À pas de chien (clair, chaleureux, un beau moment à l’ouverture).</li>
+  </ul>
+</section>
+
+<section class="dir b">
+  <div class="tete"><div class="n">Direction B</div><h2>Le camion noir</h2>
+  <p>La livrée du camion de Yoann : noir mat, traits orange, blanc. Plus spectaculaire, très contrasté, en capitales condensées. Sections pratiques (services, contact) en clair.</p></div>
+  <div class="ecran" style="background:#111315"><div style="position:absolute;right:0;top:0;bottom:0;width:58%;background:url(b2.jpg) 50% 50%/cover;filter:saturate(.9)"></div><div style="position:absolute;right:52%;top:-20%;width:46px;height:140%;background:#FF914C;transform:rotate(14deg)"></div>
+    <h3>Votre opticien<br><span>vient<br>à vous</span></h3>
+    <span class="btn">Appeler Yoann</span><div class="info">Cap Sizun · Douarnenez · Pays Bigouden</div></div>
+  <div class="pal">
+    <div style="background:#111315;color:#EEF2F0">Noir mat<br>#111315<br>fond</div>
+    <div style="background:#24282C;color:#EEF2F0">Anthracite<br>#24282C<br>rythme</div>
+    <div style="background:#F3F1EA;color:#111315;border:1px solid #ddd">Écume<br>#F3F1EA<br>sections claires</div>
+    <div style="background:#9AA3A8;color:#111315">Gris alu<br>#9AA3A8<br>détails</div>
+    <div style="background:#FF914C;color:#111315">Orange<br>#FF914C<br>boutons 8,3:1</div>
+  </div>
+  <div class="typo"><div class="t" style="font-family:BigShoulders;font-weight:800;text-transform:uppercase;color:#111315">Tout le magasin, <span style="color:#D9661C">chez vous</span></div>
+  <div class="c">Titres : Big Shoulders Display (capitales condensées) · Texte : Atkinson Hyperlegible</div></div>
+  <ul>
+    <li><b>Intro :</b> le trait orange du camion traverse l’écran et découvre le titre lettre par lettre.</li>
+    <li><b>Effets propres :</b> trait orange qui relie les sections ; montures en noir et blanc qui reprennent couleur ; carte où la tournée s’allume commune par commune.</li>
+    <li><b>Voile :</b> rideau noir avec le soleil-œil.</li>
+    <li><b>Niveau visé :</b> Ice Attitude et Efficience Triathlon. À noter : un site sombre est moins rassurant pour un public âgé.</li>
+  </ul>
+</section>
+
+<section class="dir c">
+  <div class="tete"><div class="n">Direction C</div><h2>Atelier lunetier</h2>
+  <p>Éditorial clair, encre marine et rouge, rayures de marinière en clin d’œil à la gamme Armor Lux fabriquée en France. Plus « boutique », centré sur les montures.</p></div>
+  <div class="ecran"><div class="rayures"></div><div style="position:absolute;right:6%;top:12%;width:44%;height:76%;background:url(c.jpg) 50% 50%/cover;border:6px solid #FBFAF7;box-shadow:0 10px 30px rgba(0,0,0,.2)"></div>
+    <h3>Vos lunettes, <i>choisies chez vous</i></h3>
+    <p class="p">Plus de 350 montures dans la mallette de Yoann, de l’essai au réglage.</p>
+    <span class="btn">Prendre rendez-vous</span></div>
+  <div class="pal">
+    <div style="background:#FBFAF7;color:#14213D;border:1px solid #e5e2da">Papier<br>#FBFAF7<br>fond</div>
+    <div style="background:#E8EDF2;color:#14213D">Ciel pâle<br>#E8EDF2<br>rythme</div>
+    <div style="background:#14213D;color:#fff">Marine<br>#14213D<br>texte, bandes</div>
+    <div style="background:#8A94A6;color:#14213D">Ardoise<br>#8A94A6<br>détails</div>
+    <div style="background:#C8342B;color:#fff">Rouge<br>#C8342B<br>boutons 5,3:1</div>
+  </div>
+  <div class="typo"><div class="t" style="font-family:Gloock;color:#14213D">Tout le magasin, <span style="color:#C8342B">chez vous</span></div>
+  <div class="c">Titres : Gloock (empattements contrastés) · Texte : Atkinson Hyperlegible</div></div>
+  <ul>
+    <li><b>Intro :</b> deux cercles se dessinent et deviennent une paire de lunettes, le titre apparaît à travers les verres.</li>
+    <li><b>Effets propres :</b> mallette de montures qui s’ouvre au défilement ; montures qui défilent selon la vitesse ; rayures qui se tracent sous les titres.</li>
+    <li><b>Voile :</b> glisse marine avec la paire de lunettes.</li>
+    <li><b>Niveau visé :</b> Nolanis et Lemoy (net, cartes propres, produits mis en avant).</li>
+  </ul>
+</section>
+</div>
+</body>
+</html>

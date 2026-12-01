@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-01T16:06:09.837Z",
+  "plan": "/home/claude/heoloptic-maquette/plan-images.json",
+  "attendus": 13,
+  "recus": 13,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "service-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A sunlit cottage kitchen table of weathered oak set against a deep granite window, through the window a wide calm ocean far below under a clear sky; on the table a closed dark leather glasses case, a neatly folded linen cloth and a ceramic cup of tea, grouped together; the rest of the room is a calm, plain whitewashed wall in soft warm shade. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, warm, calm and reassuring, golden-hour seaside mood, palette of warm sand beige, deep marine ink blue, soft sea blue and touches of warm orange sunlight, low warm golden-hour sunlight from the side with long soft shadows, tactile weathered oak, linen, granite, sea glass and clean glass lenses, set in a small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view on a clear late-autumn afternoon, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "service-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A sunlit cottage kitchen table of weathered oak set against a deep granite window, through the window a wide calm ocean far below under a clear sky; on the table a closed dark leather glasses case, a neatly folded linen cloth and a ceramic cup of tea, grouped together; the rest of the room is a calm, plain whitewashed wall in soft warm shade. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, warm, calm and reassuring, golden-hour seaside mood, palette of warm sand beige, deep marine ink blue, soft sea blue and touches of warm orange sunlight, low warm golden-hour sunlight from the side with long soft shadows, tactile weathered oak, linen, granite, sea glass and clean glass lenses, set in a small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view on a clear late-autumn afternoon, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "contact-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A narrow coastal country lane winding between low dry-stone walls, gorse and heather toward a rugged granite headland and the open ocean at golden hour, wide soft open sky; no vehicles, no people, no signs, no lighthouse. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, warm, calm and reassuring, golden-hour seaside mood, palette of warm sand beige, deep marine ink blue, soft sea blue and touches of warm orange sunlight, low warm golden-hour sunlight from the side with long soft shadows, tactile weathered oak, linen, granite, sea glass and clean glass lenses, set in a small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view on a clear late-autumn afternoon, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. A small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "contact-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A narrow coastal country lane winding between low dry-stone walls, gorse and heather toward a rugged granite headland and the open ocean at golden hour, wide soft open sky; no vehicles, no people, no signs, no lighthouse. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, warm, calm and reassuring, golden-hour seaside mood, palette of warm sand beige, deep marine ink blue, soft sea blue and touches of warm orange sunlight, low warm golden-hour sunlight from the side with long soft shadows, tactile weathered oak, linen, granite, sea glass and clean glass lenses, set in a small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view on a clear late-autumn afternoon, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. A small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "page-404.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A completely out-of-focus seascape at dusk, as if seen without glasses: the horizon, a few rocks and the last light of the sun dissolved into soft round blurs of sand, blue and warm orange, calm and gentle, no people, no boats, no text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, warm, calm and reassuring, golden-hour seaside mood, palette of warm sand beige, deep marine ink blue, soft sea blue and touches of warm orange sunlight, low warm golden-hour sunlight from the side with long soft shadows, tactile weathered oak, linen, granite, sea glass and clean glass lenses, set in a small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view on a clear late-autumn afternoon, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/service-ouverture",
+      "attendu": "service-ouverture.jpg",
+      "fichier": "service-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A sunlit cottage kitchen table of weathered oak set against a deep granite window, through the window a wide calm ocean far below under a clear sky; on the table a closed dark leather glasses case, a neatly folded linen cloth and a ceramic cup of tea, grouped together; the rest of the room is a calm, plain whitewashed wall in soft warm shade. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, warm, calm and reassuring, golden-hour seaside mood, palette of warm sand beige, deep marine ink blue, soft sea blue and touches of warm orange sunlight, low warm golden-hour sunlight from the side with long soft shadows, tactile weathered oak, linen, granite, sea glass and clean glass lenses, set in a small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view on a clear late-autumn afternoon, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/service-ouverture",
+      "mobile": true,
+      "attendu": "service-ouverture-mobile.jpg",
+      "fichier": "service-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A sunlit cottage kitchen table of weathered oak set against a deep granite window, through the window a wide calm ocean far below under a clear sky; on the table a closed dark leather glasses case, a neatly folded linen cloth and a ceramic cup of tea, grouped together; the rest of the room is a calm, plain whitewashed wall in soft warm shade. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, warm, calm and reassuring, golden-hour seaside mood, palette of warm sand beige, deep marine ink blue, soft sea blue and touches of warm orange sunlight, low warm golden-hour sunlight from the side with long soft shadows, tactile weathered oak, linen, granite, sea glass and clean glass lenses, set in a small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view on a clear late-autumn afternoon, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "attendu": "contact-ouverture.jpg",
+      "fichier": "contact-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A narrow coastal country lane winding between low dry-stone walls, gorse and heather toward a rugged granite headland and the open ocean at golden hour, wide soft open sky; no vehicles, no people, no signs, no lighthouse. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, warm, calm and reassuring, golden-hour seaside mood, palette of warm sand beige, deep marine ink blue, soft sea blue and touches of warm orange sunlight, low warm golden-hour sunlight from the side with long soft shadows, tactile weathered oak, linen, granite, sea glass and clean glass lenses, set in a small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view on a clear late-autumn afternoon, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. A small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "mobile": true,
+      "attendu": "contact-ouverture-mobile.jpg",
+      "fichier": "contact-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A narrow coastal country lane winding between low dry-stone walls, gorse and heather toward a rugged granite headland and the open ocean at golden hour, wide soft open sky; no vehicles, no people, no signs, no lighthouse. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, warm, calm and reassuring, golden-hour seaside mood, palette of warm sand beige, deep marine ink blue, soft sea blue and touches of warm orange sunlight, low warm golden-hour sunlight from the side with long soft shadows, tactile weathered oak, linen, granite, sea glass and clean glass lenses, set in a small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view on a clear late-autumn afternoon, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. A small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-essai",
+      "attendu": "accueil-essai.jpg",
+      "fichier": "accueil-essai.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/lieu-domicile",
+      "attendu": "lieu-domicile.jpg",
+      "fichier": "lieu-domicile.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/lieu-travail",
+      "attendu": "lieu-travail.jpg",
+      "fichier": "lieu-travail.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/lieu-etablissement",
+      "attendu": "lieu-etablissement.jpg",
+      "fichier": "lieu-etablissement.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/service-verres",
+      "attendu": "service-verres.jpg",
+      "fichier": "service-verres.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/service-lentilles",
+      "attendu": "service-lentilles.jpg",
+      "fichier": "service-lentilles.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/service-basse-vision",
+      "attendu": "service-basse-vision.jpg",
+      "fichier": "service-basse-vision.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/etape-suivi",
+      "attendu": "etape-suivi.jpg",
+      "fichier": "etape-suivi.jpg",
+      "priorite": "Facultative",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/page-404",
+      "attendu": "page-404.jpg",
+      "fichier": "page-404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A completely out-of-focus seascape at dusk, as if seen without glasses: the horizon, a few rocks and the last light of the sun dissolved into soft round blurs of sand, blue and warm orange, calm and gentle, no people, no boats, no text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, warm, calm and reassuring, golden-hour seaside mood, palette of warm sand beige, deep marine ink blue, soft sea blue and touches of warm orange sunlight, low warm golden-hour sunlight from the side with long soft shadows, tactile weathered oak, linen, granite, sea glass and clean glass lenses, set in a small stone cottage on a rugged Atlantic headland with granite rocks, heather and a wide ocean view on a clear late-autumn afternoon, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}

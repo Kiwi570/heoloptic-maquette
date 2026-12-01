@@ -1,0 +1,397 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "langueAutre": "Autre langue",
+  "actionEntete": "Rendez-vous",
+  "appeler": "Appeler",
+  "appelerYoann": "Appeler Yoann",
+  "sommaire": "Sommaire",
+  "confort": "Suivre Héol Optic",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette de présentation : formulaires simulés, rien n'est envoyé.",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Opticien à domicile",
+  "logo": "Héol Optic, accueil",
+  "telephone": "06 61 53 30 74",
+  "zoneCourte": "Cap Sizun · Pays de Douarnenez · Haut Pays Bigouden",
+  "horaires": "Du lundi au samedi, de 9 h à 20 h, sur rendez-vous",
+  "mentions": "Mentions légales : à compléter",
+  "confidentialite": "Politique de confidentialité : à compléter",
+  "facebook": "Héol Optic sur Facebook",
+  "emailLibelle": "E-mail",
+  "telLibelle": "Téléphone",
+  "zoneLibelle": "Secteur",
+  "piedPhrase": "L'opticien qui vient jusqu'à vous.",
+  "fermerImage": "Fermer l'image",
+  "precedente": "Image précédente",
+  "suivante": "Image suivante",
+  "agrandir": "Agrandir l'image",
+  "emailPied": "E-mail :"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Héol Optic : opticien à domicile dans le Cap Sizun",
+   "description": "Lunettes, verres, lentilles et basse vision à domicile dans le Cap Sizun, le Pays de Douarnenez et le Haut Pays Bigouden. Déplacement gratuit, du lundi au samedi, de 9 h à 20 h.",
+   "nav": "Accueil",
+   "partageAlt": "Héol Optic, l'opticien qui vient jusqu'à vous",
+   "accroche": "L'opticien qui vient jusqu'à vous"
+  },
+  "service": {
+   "titre": "Le service : comment ça se passe | Héol Optic",
+   "description": "Rendez-vous, essai et choix de la monture, livraison et ajustement, suivi : le service d'opticien à domicile pas à pas, avec ses garanties.",
+   "nav": "Le service",
+   "partageAlt": "Le service Héol Optic, pas à pas",
+   "accroche": "Comment ça se passe, pas à pas"
+  },
+  "montures": {
+   "titre": "Les montures : plus de 350 dans la mallette | Héol Optic",
+   "description": "Classiques, vintage, originales, éco-responsables, Armor Lux fabriquée en France : plus de 350 montures à essayer chez vous.",
+   "nav": "Les montures",
+   "partageAlt": "Les montures Héol Optic posées dans le paysage du Cap",
+   "accroche": "Plus de 350 montures, dans la mallette"
+  },
+  "yoann": {
+   "titre": "Qui suis-je ? Yoann Garnier, opticien diplômé | Héol Optic",
+   "description": "Yoann Garnier, opticien diplômé depuis plus de 18 ans, dont 12 ans à la tête d'un magasin d'Audierne. Aujourd'hui, le magasin vient à vous.",
+   "nav": "Qui suis-je ?",
+   "partageAlt": "Portrait de Yoann Garnier, opticien à domicile",
+   "accroche": "Yoann Garnier, opticien diplômé"
+  },
+  "contact": {
+   "titre": "Contact et rendez-vous | Héol Optic",
+   "description": "Appelez Yoann au 06 61 53 30 74 ou demandez un rendez-vous : déplacement gratuit du lundi au samedi, de 9 h à 20 h.",
+   "nav": "Contact",
+   "partageAlt": "Contact Héol Optic : 06 61 53 30 74",
+   "accroche": "Appelez Yoann, il vient à vous"
+  },
+  "404": {
+   "titre": "Page introuvable | Héol Optic",
+   "description": "Cette page n'existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Page introuvable",
+   "accroche": "Page introuvable"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "surtitre": "Opticien à domicile",
+   "titre1": "L'opticien qui vient",
+   "titre2": "jusqu'à vous",
+   "texte": "Lunettes, verres, lentilles et basse vision : Yoann Garnier, opticien diplômé, apporte le magasin chez vous, au travail, en foyer de vie, en EHPAD ou à l'hôpital.",
+   "action": "Appeler le 06 61 53 30 74",
+   "action2": "Demander un rendez-vous",
+   "info": "Déplacement gratuit · du lundi au samedi, 9 h – 20 h",
+   "verre": "Faites glisser le verre",
+   "alt": "Une paire de lunettes posée sur un poteau de bois, face à la mer au coucher du soleil"
+  },
+  "concept": {
+   "surtitre": "Le concept",
+   "titre1": "Tout le magasin,",
+   "titre2": "chez vous",
+   "texte": "Le choix et les services d'un magasin, sans vous déplacer : Yoann arrive avec plus de 350 montures, prend le temps de vous écouter et vous conseille là où vous êtes, sur rendez-vous.",
+   "l1": "Lunettes de vue et de soleil",
+   "l2": "Verres, dont progressifs",
+   "l3": "Lentilles de contact",
+   "l4": "Basse vision",
+   "l5": "Tiers payant et 100 % Santé",
+   "l6": "Service après-vente",
+   "legende": "Yoann et son camion, sur le port d'Audierne",
+   "lien": "Le service en détail",
+   "alt": "Yoann Garnier devant son camion Héol Optic, sur le port d'Audierne, une mallette de montures à la main"
+  },
+  "lieux": {
+   "titre1": "Là où",
+   "titre2": "vous êtes",
+   "texte": "Le déplacement est gratuit, du lundi au samedi, de 9 h à 20 h. Autres secteurs et horaires sur demande.",
+   "alt": "Les mains de l'opticien déplient une paire de lunettes sur une table de cuisine, près d'une fenêtre"
+  },
+  "etapes": {
+   "surtitre": "Comment ça marche",
+   "titre1": "Quatre étapes,",
+   "titre2": "un seul opticien"
+  },
+  "montures": {
+   "surtitre": "Les montures",
+   "titre1": "Plus de 350 montures,",
+   "titre2": "dans la mallette",
+   "texte": "Classiques, vintage, originales ou éco-responsables, et une nouvelle gamme Armor Lux fabriquée en France.",
+   "lien": "Voir les montures",
+   "region": "Quelques montures, à faire défiler",
+   "rocher": "Au soleil du soir",
+   "rocherAlt": "Plusieurs paires de lunettes posées sur un rocher, entre les herbes, à la lumière du soir"
+  },
+  "avantages": {
+   "surtitre": "Les conditions",
+   "titre1": "Les bons comptes,",
+   "titre2": "en clair",
+   "lien": "Toutes les conditions"
+  },
+  "yoann": {
+   "surtitre": "Qui suis-je ?",
+   "titre1": "Yoann Garnier,",
+   "titre2": "opticien diplômé",
+   "texte": "Plus de 18 ans de métier, dont 12 ans à la tête d'un magasin d'optique à Audierne, où il a développé une expertise en basse vision. Avec Héol Optic, il va vers celles et ceux qui ont peu de temps ou du mal à se déplacer, avec un service personnalisé, à l'écoute, à un prix juste.",
+   "citation": "« Un vrai service de proximité. »",
+   "lien": "Son parcours",
+   "alt": "Portrait de Yoann Garnier, opticien diplômé"
+  },
+  "zone": {
+   "surtitre": "La zone",
+   "titre1": "Où passe",
+   "titre2": "la tournée",
+   "texte": "Le Cap Sizun, le Pays de Douarnenez et le Haut Pays Bigouden : Audierne, Douarnenez, Pouldreuzic, Plogoff, Plozévet… et l'île de Sein. Autres secteurs sur demande.",
+   "legende": "Schéma indicatif du secteur",
+   "carte": "Carte schématique du Cap Sizun, de la baie de Douarnenez et de la baie d'Audierne, avec Audierne, Douarnenez, Pouldreuzic, Plogoff, Plozévet et l'île de Sein",
+   "lien": "Le secteur et les horaires"
+  },
+  "fin": {
+   "l1": "Si vous",
+   "l2": "n'arrivez",
+   "l3": "pas à lire",
+   "l4": "jusqu'au",
+   "l5": "bout, c'est",
+   "l6": "qu'il est",
+   "l7": "temps de",
+   "l8": "prendre",
+   "l9": "rendez-vous",
+   "action": "Appeler le 06 61 53 30 74",
+   "action2": "Demander un rendez-vous",
+   "legende": "La phrase est écrite à l'arrière du camion de Yoann.",
+   "alt": "L'arrière du camion Héol Optic : « Si vous n'arrivez pas à lire jusqu'au bout, c'est qu'il est temps de prendre rendez-vous »"
+  }
+ },
+ "service": {
+  "hero": {
+   "surtitre": "Le service",
+   "titre1": "Comment ça se passe,",
+   "titre2": "pas à pas",
+   "texte": "Du premier appel au dernier réglage, tout se fait là où vous êtes, avec le même opticien.",
+   "action": "Appeler le 06 61 53 30 74",
+   "info": "Déplacement gratuit · du lundi au samedi, 9 h – 20 h",
+   "alt": "Une table de cuisine au soleil devant une fenêtre ouverte sur la mer, un étui à lunettes et une tasse de thé"
+  },
+  "etapes": {
+   "surtitre": "Le déroulé",
+   "titre1": "Du coup de fil",
+   "titre2": "au bon réglage"
+  },
+  "lieux": {
+   "surtitre": "Les lieux",
+   "titre1": "Chez vous, au travail,",
+   "titre2": "en établissement",
+   "lien": "Demander une visite"
+  },
+  "services": {
+   "surtitre": "Les services",
+   "titre1": "Ce que Yoann",
+   "titre2": "apporte avec lui",
+   "lien": "Demander ce service"
+  },
+  "conditions": {
+   "surtitre": "Garanties et conditions",
+   "titre1": "Tout est écrit,",
+   "titre2": "noir sur blanc",
+   "source": "D'après les conditions commerciales et garanties de Héol Optic, mises à jour le 14 avril 2022."
+  },
+  "faq": {
+   "surtitre": "Questions fréquentes",
+   "titre1": "Vos questions,",
+   "titre2": "nos réponses"
+  },
+  "fin": {
+   "titre1": "Un coup de fil",
+   "titre2": "suffit",
+   "texte": "Yoann vous rappelle pour fixer le jour, l'heure et le lieu.",
+   "action": "Appeler le 06 61 53 30 74",
+   "action2": "Demander un rendez-vous"
+  }
+ },
+ "montures": {
+  "hero": {
+   "surtitre": "Les montures",
+   "titre1": "Plus de 350 montures,",
+   "titre2": "dans la mallette",
+   "texte": "Classiques, vintage, originales, éco-responsables : on les essaie chez vous, dans votre lumière.",
+   "action": "Demander à voir la mallette",
+   "info": "Déplacement et devis gratuits",
+   "alt": "Plusieurs paires de lunettes posées sur un rocher, entre les herbes et les piquets de bois, à la lumière du soir"
+  },
+  "mallette": {
+   "g": "Le magasin",
+   "d": "tient dans une mallette",
+   "apres": "Un plateau de la mallette : dans chaque case, une monture à essayer.",
+   "titre": "Le magasin tient dans une mallette",
+   "alt": "Le plateau de la mallette de Yoann, des dizaines de montures rangées dans leurs cases"
+  },
+  "marques": {
+   "surtitre": "Dans la mallette",
+   "titre1": "Quelques marques",
+   "titre2": "à essayer",
+   "sansPhoto": "Photo à fournir"
+  },
+  "styles": {
+   "titre": "Classiques, vintage, originales, éco-responsables, fabriquées en France",
+   "r1": "Classiques · Vintage · Originales ·",
+   "r2": "Éco-responsables · Fabriquées en France ·"
+  },
+  "galerie": {
+   "surtitre": "En images",
+   "titre1": "Posées",
+   "titre2": "dans le Cap",
+   "texte": "Les montures de Héol Optic, photographiées au bord de la mer, sur les filets du port ou sur la table.",
+   "tout": "Toutes",
+   "vue": "Vue",
+   "soleil": "Soleil",
+   "sport": "Sport",
+   "enfants": "Enfants",
+   "compte": "{n} photos",
+   "region": "Galerie des montures"
+  },
+  "fin": {
+   "titre1": "Essayez-les",
+   "titre2": "chez vous",
+   "texte": "Dites à Yoann ce que vous cherchez : il prépare la mallette en conséquence.",
+   "action": "Demander à voir la mallette",
+   "action2": "Appeler le 06 61 53 30 74"
+  }
+ },
+ "yoann": {
+  "hero": {
+   "surtitre": "Qui suis-je ?",
+   "titre1": "Yoann Garnier,",
+   "titre2": "opticien diplômé",
+   "texte": "Plus de 18 ans de métier, dont 12 ans comme directeur de magasin à Audierne. Aujourd'hui, c'est le magasin qui vient à vous.",
+   "action": "Appeler Yoann",
+   "info": "06 61 53 30 74 · du lundi au samedi, 9 h – 20 h",
+   "alt": "Portrait de Yoann Garnier, opticien diplômé, souriant"
+  },
+  "parcours": {
+   "surtitre": "Le parcours",
+   "titre1": "De la boutique",
+   "titre2": "à la route",
+   "e1t": "Plus de 18 ans",
+   "e1": "d'exercice comme opticien diplômé.",
+   "e2t": "12 ans",
+   "e2": "à la tête d'un magasin d'optique à Audierne.",
+   "e3t": "Basse vision",
+   "e3": "une expertise développée au fil de ces années.",
+   "e4t": "Héol Optic",
+   "e4": "le magasin sur la route, pour celles et ceux qui ont peu de temps ou du mal à se déplacer.",
+   "legende": "Sur le port d'Audierne, avec la mallette",
+   "alt": "Yoann Garnier devant son camion Héol Optic, sur le port d'Audierne, une mallette de montures à la main"
+  },
+  "heol": {
+   "surtitre": "Le nom",
+   "titre1": "Héol,",
+   "titre2": "le soleil",
+   "texte": "En breton, heol veut dire soleil. Sur le logo, le soleil est aussi un œil.",
+   "v1t": "L'écoute",
+   "v1": "Prendre le temps de comprendre comment vous vivez avec vos yeux.",
+   "v2t": "L'échange",
+   "v2": "Choisir ensemble, chez vous, sans pression de magasin.",
+   "v3t": "Le juste prix",
+   "v3": "Un service personnalisé, à un prix juste.",
+   "citation": "« Un vrai service de proximité. »"
+  },
+  "presse": {
+   "surtitre": "On en parle",
+   "titre1": "Dans la presse",
+   "titre2": "et à la radio",
+   "lire": "Lire l'article",
+   "ecouter": "Écouter l'interview",
+   "nouvel": "(nouvel onglet)"
+  },
+  "fin": {
+   "titre1": "Faisons",
+   "titre2": "connaissance",
+   "texte": "Le premier rendez-vous commence par un appel.",
+   "action": "Appeler le 06 61 53 30 74",
+   "action2": "Demander un rendez-vous"
+  }
+ },
+ "contact": {
+  "hero": {
+   "surtitre": "Contact",
+   "titre1": "Appelez Yoann,",
+   "titre2": "il vient à vous",
+   "texte": "Un appel suffit pour fixer le jour, l'heure et le lieu. Vous pouvez aussi laisser une demande : Yoann vous rappelle.",
+   "action": "06 61 53 30 74",
+   "actionAria": "Appeler Héol Optic au 06 61 53 30 74",
+   "info": "Du lundi au samedi, de 9 h à 20 h",
+   "lien": "Laisser une demande",
+   "alt": "Une petite route de campagne entre des murets de pierre sèche, vers la mer, au soleil couchant"
+  },
+  "statut": {
+   "ouvert": "Aujourd'hui, rendez-vous possibles jusqu'à 20 h",
+   "bientot": "Aujourd'hui, rendez-vous possibles de 9 h à 20 h",
+   "ferme": "Journée terminée · rendez-vous possibles demain dès 9 h",
+   "dimanche": "Pas de déplacement le dimanche · lundi dès 9 h",
+   "samedi": "Journée terminée · lundi dès 9 h",
+   "ferie": "Jour férié : appelez pour connaître les disponibilités"
+  },
+  "form": {
+   "surtitre": "Demande de rendez-vous",
+   "titre1": "Dites-nous",
+   "titre2": "l'essentiel",
+   "etapes": "Trois choses : ce dont vous avez besoin, où et quand, puis vos coordonnées.",
+   "besoin": "De quoi avez-vous besoin ?",
+   "b1": "Des lunettes",
+   "b2": "Des verres progressifs",
+   "b3": "Des lentilles",
+   "b4": "Basse vision",
+   "b5": "Un réglage ou une réparation",
+   "b6": "Voir la mallette",
+   "lieu": "Où Yoann doit-il venir ?",
+   "lDomicile": "À domicile",
+   "lTravail": "Au travail",
+   "lEtablissement": "En foyer de vie, EHPAD ou hôpital",
+   "commune": "Commune",
+   "communeAide": "Par exemple : Audierne, Plouhinec, Douarnenez…",
+   "moment": "Quel moment vous arrange ?",
+   "m1": "Le matin",
+   "m2": "L'après-midi",
+   "m3": "En fin de journée",
+   "nom": "Votre nom",
+   "tel": "Votre téléphone",
+   "telAide": "Yoann vous rappelle à ce numéro.",
+   "message": "Un mot pour Yoann (facultatif)",
+   "envoyer": "Envoyer la demande",
+   "donnees": "Vos coordonnées servent uniquement à vous rappeler pour ce rendez-vous.",
+   "simule": "Maquette : la demande est simulée, rien n'a été envoyé. Pour un vrai rendez-vous, appelez le 06 61 53 30 74.",
+   "recap": "Votre demande",
+   "recapVide": "Faites vos choix : ils s'affichent ici.",
+   "erreurNom": "Indiquez votre nom.",
+   "erreurTel": "Indiquez un numéro de téléphone à 10 chiffres.",
+   "erreurCommune": "Indiquez votre commune."
+  },
+  "zone": {
+   "surtitre": "Secteur et horaires",
+   "titre1": "Du lundi",
+   "titre2": "au samedi",
+   "lundi": "Lundi",
+   "mardi": "Mardi",
+   "mercredi": "Mercredi",
+   "jeudi": "Jeudi",
+   "vendredi": "Vendredi",
+   "samedi": "Samedi",
+   "dimanche": "Dimanche",
+   "heures": "9 h – 20 h",
+   "repos": "Pas de tournée",
+   "autres": "Autres secteurs et horaires sur demande.",
+   "ecrire": "Écrire à Yoann",
+   "suivre": "Suivre sur Facebook"
+  }
+ },
+ "introuvable": {
+  "titre1": "Cette page",
+  "titre2": "n'est pas très nette",
+  "texte": "L'adresse demandée n'existe pas ou plus. Revenez à l'accueil, ou appelez Yoann au 06 61 53 30 74.",
+  "retour": "Retour à l'accueil",
+  "alt": "Un paysage de mer tout flou, comme vu sans lunettes"
+ }
+}

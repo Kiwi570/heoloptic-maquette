@@ -1,0 +1,461 @@
+[
+ {
+  "source": "recu/logo-sombre.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Héol Optic, opticien à domicile",
+  "marque": "principale"
+ },
+ {
+  "source": "recu/apercu-montures-2.jpg",
+  "nom": "accueil-ouverture",
+  "role": "section-fond",
+  "ratio": "1:1",
+  "mobile": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1280,
+   1600
+  ],
+  "cadrage": [
+   54,
+   56
+  ],
+  "beaute": 5,
+  "page": "accueil",
+  "alt": "Une paire de lunettes posée sur un poteau de bois, face à la mer au coucher du soleil"
+ },
+ {
+  "source": "recu/opticien-domicile.jpg",
+  "nom": "yoann-camion",
+  "role": "galerie",
+  "ratio": "3:2",
+  "mobile": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1280,
+   1600
+  ],
+  "cadrage": [
+   40,
+   45
+  ],
+  "beaute": 4,
+  "alt": "Yoann Garnier devant son camion Héol Optic, sur le port d'Audierne, une mallette de montures à la main"
+ },
+ {
+  "source": "recu/yoann-garnier-opticien-audierne.jpg",
+  "nom": "yoann-portrait",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "cadrage": [
+   50,
+   40
+  ],
+  "beaute": 4,
+  "page": "yoann",
+  "alt": "Portrait de Yoann Garnier, opticien diplômé"
+ },
+ {
+  "source": "recu/apercu-montures-4.jpg",
+  "nom": "montures-ouverture",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "4:5",
+  "largeurs": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "cadrage": [
+   52,
+   60
+  ],
+  "beaute": 5,
+  "page": "montures",
+  "zone_texte": "haut",
+  "alt": "Plusieurs paires de lunettes posées sur un rocher, entre les herbes et les piquets de bois, à la lumière du soir"
+ },
+ {
+  "source": "recu/lunette-origine-france-garantie.jpg",
+  "nom": "mallette",
+  "role": "section-fond",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280,
+   1672
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Le plateau de la mallette de Yoann, des dizaines de montures rangées dans leurs cases"
+ },
+ {
+  "source": "recu/reglage-reparation-lunette.jpg",
+  "nom": "reglage",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "cadrage": [
+   53,
+   55
+  ],
+  "beaute": 4,
+  "alt": "Une monture écaille et les pinces de réglage de l'opticien sur un plan de travail en bois"
+ },
+ {
+  "source": "recu/apercu-montures-3.jpg",
+  "nom": "montures-yeux-doux",
+  "role": "produit",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "cadrage": [
+   45,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Montures Les Yeux Doux posées autour de leur étui, sur une table en bois"
+ },
+ {
+  "source": "recu/apercu-montures-9-net.jpg",
+  "nom": "montures-armor-lux",
+  "role": "produit",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   940
+  ],
+  "beaute": 3,
+  "alt": "Une monture rouge Armor Lux, fabriquée en France, posée sur des filets de pêche bleus au port"
+ },
+ {
+  "source": "recu/apercu-montures-6-net.jpg",
+  "nom": "montures-filets",
+  "role": "produit",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   940
+  ],
+  "beaute": 3,
+  "alt": "Deux montures posées sur des filets de pêche, avec le port et les maisons en arrière-plan"
+ },
+ {
+  "source": "recu/apercu-montures-7-net.jpg",
+  "nom": "montures-sport",
+  "role": "produit",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   940
+  ],
+  "beaute": 3,
+  "alt": "Un masque de plongée à la vue posé sur les rochers, la mer et des îlots au loin"
+ },
+ {
+  "source": "recu/apercu-montures-8-net.jpg",
+  "nom": "montures-enfants",
+  "role": "produit",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   940
+  ],
+  "beaute": 3,
+  "alt": "Deux peluches qui portent des lunettes d'enfant, une paire de vue bleue et une paire de soleil"
+ },
+ {
+  "source": "recu/apercu-montures-10-net.jpg",
+  "nom": "montures-etui",
+  "role": "produit",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   940
+  ],
+  "beaute": 3,
+  "alt": "Plusieurs montures autour d'un étui noir ouvert, sur une table en bois"
+ },
+ {
+  "source": "recu/apercu-montures.jpg",
+  "nom": "montures-soleil",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1200
+  ],
+  "cadrage": [
+   48,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Un présentoir en bois avec trois paires de lunettes de soleil"
+ },
+ {
+  "source": "recu/apercu-montures-2.jpg",
+  "nom": "montures-poteau",
+  "role": "produit",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "cadrage": [
+   54,
+   56
+  ],
+  "beaute": 5,
+  "alt": "Une paire de lunettes posée sur un poteau de bois, face à la mer au coucher du soleil"
+ },
+ {
+  "source": "recu/apercu-montures-4.jpg",
+  "nom": "montures-rocher",
+  "role": "produit",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "cadrage": [
+   52,
+   58
+  ],
+  "beaute": 5,
+  "alt": "Plusieurs paires de lunettes posées sur un rocher, entre les herbes, à la lumière du soir"
+ },
+ {
+  "source": "recu/opticien-audierne.jpg",
+  "nom": "camion-blague",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   960
+  ],
+  "cadrage": [
+   56,
+   50
+  ],
+  "beaute": 3,
+  "alt": "L'arrière du camion Héol Optic au port : « Si vous n'arrivez pas à lire jusqu'au bout, c'est qu'il est temps de prendre rendez-vous »"
+ },
+ {
+  "source": "recu/ouest-france-opticien-domicile.jpg",
+  "nom": "presse-ouest-france",
+  "role": "vignette",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   960,
+   1240
+  ],
+  "cadrage": [
+   50,
+   0
+  ],
+  "beaute": 2,
+  "alt": "Article d'Ouest-France : l'opticien Yoann Garnier se déplace à domicile avec plus de 300 montures"
+ },
+ {
+  "source": "recu/opticien-mobile.png",
+  "nom": "presse-ile-de-sein",
+  "role": "vignette",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   542
+  ],
+  "cadrage": [
+   50,
+   0
+  ],
+  "beaute": 2,
+  "alt": "Article d'Ouest-France : un opticien fait des visites à domicile sur l'île de Sein"
+ },
+ {
+  "source": "recu/opticien-audierne-2.jpg",
+  "nom": "presse-audierne",
+  "role": "vignette",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   703
+  ],
+  "cadrage": [
+   50,
+   0
+  ],
+  "beaute": 2,
+  "alt": "Page du magazine de la commune d'Audierne qui présente Héol Optic"
+ },
+ {
+  "source": "recu/grok/service-ouverture.jpg",
+  "source_mobile": "recu/grok/service-ouverture-mobile.jpg",
+  "nom": "grok/service-ouverture",
+  "role": "section-fond",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "beaute": 5,
+  "page": "service",
+  "emplacement": "Ouverture de la page Le service (plein cadre, titre à gauche)",
+  "priorite": "Indispensable",
+  "gabarit": "ouverture",
+  "consigne_scene": "A sunlit cottage kitchen table of weathered oak set against a deep granite window, through the window a wide calm ocean far below under a clear sky; on the table a closed dark leather glasses case, a neatly folded linen cloth and a ceramic cup of tea, grouped together; the rest of the room is a calm, plain whitewashed wall in soft warm shade.",
+  "alt": "Une table de cuisine au soleil devant une fenêtre ouverte sur la mer, un étui à lunettes et une tasse de thé"
+ },
+ {
+  "source": "recu/grok/contact-ouverture.jpg",
+  "source_mobile": "recu/grok/contact-ouverture-mobile.jpg",
+  "nom": "grok/contact-ouverture",
+  "role": "section-fond",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "beaute": 5,
+  "page": "contact",
+  "emplacement": "Ouverture de la page Contact (plein cadre, titre et numéro à gauche)",
+  "priorite": "Indispensable",
+  "gabarit": "ouverture",
+  "consigne_scene": "A narrow coastal country lane winding between low dry-stone walls, gorse and heather toward a rugged granite headland and the open ocean at golden hour, wide soft open sky; no vehicles, no people, no signs, no lighthouse.",
+  "alt": "Une petite route de campagne entre des murets de pierre sèche, vers la mer, au soleil couchant"
+ },
+ {
+  "source": "recu/grok/accueil-essai.jpg",
+  "nom": "grok/accueil-essai",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 4,
+  "page": "accueil",
+  "emplacement": "Accueil, section « Là où vous êtes » (grande image à côté de la liste des lieux)",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Close-up of two hands of an optician, only the hands and forearms in the rolled sleeves of a light blue shirt, no face, gently unfolding a pair of tortoiseshell eyeglasses above a weathered oak kitchen table next to a window with a distant sea view; an open shallow wooden tray with a few other pairs of eyeglasses lies softly out of focus in the background; warm late-afternoon light.",
+  "alt": "Les mains de l'opticien déplient une paire de lunettes sur une table de cuisine, près d'une fenêtre"
+ },
+ {
+  "source": "recu/grok/lieu-domicile.jpg",
+  "nom": "grok/lieu-domicile",
+  "role": "vignette",
+  "ratio": "4:3",
+  "beaute": 4,
+  "page": "service",
+  "emplacement": "Le service, carte « Chez vous »",
+  "priorite": "Conseillée",
+  "gabarit": "lieu",
+  "consigne_scene": "The blue-painted wooden front door of a traditional granite stone cottage standing slightly ajar, two pots of hydrangeas by the stone step, warm morning sun on the granite, a glimpse of the ocean at the edge of the frame, inviting and calm, no people, no house number, no sign.",
+  "alt": "La porte bleue entrouverte d'une maison en pierre, des hortensias sur le seuil"
+ },
+ {
+  "source": "recu/grok/lieu-travail.jpg",
+  "nom": "grok/lieu-travail",
+  "role": "vignette",
+  "ratio": "4:3",
+  "beaute": 4,
+  "page": "service",
+  "emplacement": "Le service, carte « Au travail »",
+  "priorite": "Conseillée",
+  "gabarit": "lieu",
+  "consigne_scene": "A tidy light wooden desk by a large window in a small bright office, a pair of eyeglasses folded on top of a closed notebook with a plain blank cover, a ceramic mug and a small green plant, soft daylight, a distant sea visible through the window, no computer, no screen, no people.",
+  "alt": "Un bureau clair près d'une grande fenêtre, une paire de lunettes pliée sur un carnet"
+ },
+ {
+  "source": "recu/grok/lieu-etablissement.jpg",
+  "nom": "grok/lieu-etablissement",
+  "role": "vignette",
+  "ratio": "4:3",
+  "beaute": 4,
+  "page": "service",
+  "emplacement": "Le service, carte « En établissement » (EHPAD, foyer de vie, hôpital)",
+  "priorite": "Conseillée",
+  "gabarit": "lieu",
+  "consigne_scene": "A calm, bright and welcoming lounge of a care residence, three empty upholstered armchairs with knitted throws around a low wooden table facing tall windows onto a green garden, a pair of reading glasses resting on the table, soft morning light, homely rather than clinical, no people, no medical equipment.",
+  "alt": "Un salon lumineux de résidence, trois fauteuils vides tournés vers le jardin"
+ },
+ {
+  "source": "recu/grok/service-verres.jpg",
+  "nom": "grok/service-verres",
+  "role": "vignette",
+  "ratio": "4:3",
+  "beaute": 5,
+  "page": "service",
+  "emplacement": "Le service, carte « Lunettes et verres »",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Macro photograph of a single clear round eyeglass lens standing upright on a granite rock by the sea; through the lens the ocean horizon appears perfectly sharp while everything around the lens is softly out of focus; warm golden light, shallow depth of field, no frame logo, no text.",
+  "alt": "Un verre de lunettes posé sur un rocher : à travers lui, l'horizon est net, le reste est flou"
+ },
+ {
+  "source": "recu/grok/service-lentilles.jpg",
+  "nom": "grok/service-lentilles",
+  "role": "vignette",
+  "ratio": "4:3",
+  "beaute": 4,
+  "page": "service",
+  "emplacement": "Le service, carte « Lentilles de contact »",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A small white contact lens case and a plain unlabeled white bottle on a light stone bathroom shelf, a sprig of dried sea lavender in a small glass, soft morning window light, minimal and clean, no text, no label, no brand.",
+  "alt": "Un étui à lentilles et un flacon blanc sur une étagère de salle de bain, au soleil du matin"
+ },
+ {
+  "source": "recu/grok/service-basse-vision.jpg",
+  "nom": "grok/service-basse-vision",
+  "role": "vignette",
+  "ratio": "4:3",
+  "beaute": 4,
+  "page": "service",
+  "emplacement": "Le service, carte « Basse vision »",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A large round hand magnifier with a turned wooden handle resting on a natural linen tablecloth beside a sunny window, the linen weave clearly enlarged through the glass, a pair of reading glasses nearby, warm calm light, no text, no newspaper.",
+  "alt": "Une grande loupe à manche en bois posée sur une nappe en lin, près d'une fenêtre"
+ },
+ {
+  "source": "recu/grok/etape-suivi.jpg",
+  "nom": "grok/etape-suivi",
+  "role": "vignette",
+  "ratio": "4:3",
+  "beaute": 4,
+  "page": "service",
+  "emplacement": "Le service, étape 4 « Suivi et entretien »",
+  "priorite": "Facultative",
+  "gabarit": "scene-metier",
+  "consigne_scene": "An open dark glasses case holding a pair of eyeglasses, a folded microfiber cloth and a tiny optician's screwdriver on a painted wooden windowsill, the ocean softly blurred beyond the glass, late afternoon light, no text.",
+  "alt": "Un étui ouvert avec une paire de lunettes, une chiffonnette et un petit tournevis sur un rebord de fenêtre"
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "beaute": 4,
+  "page": "404",
+  "emplacement": "Page introuvable (fond plein cadre)",
+  "priorite": "Conseillée",
+  "gabarit": "404",
+  "consigne_scene": "A completely out-of-focus seascape at dusk, as if seen without glasses: the horizon, a few rocks and the last light of the sun dissolved into soft round blurs of sand, blue and warm orange, calm and gentle, no people, no boats, no text.",
+  "alt": "Un paysage de mer tout flou, comme vu sans lunettes"
+ }
+]
