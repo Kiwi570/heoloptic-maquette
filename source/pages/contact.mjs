@@ -1,15 +1,16 @@
 /* Contact : appel, demande de rendez-vous simulée, secteur et horaires. */
 import { html, brut } from '../../outils/gabarit.mjs';
-import { titre, surtitre, boutonTel, soleil, ICONE_TEL, carte } from '../gabarits/elements.mjs';
+import { titre, surtitre, boutonTel, soleil, ICONE_TEL, carte, icone } from '../gabarits/elements.mjs';
 
 export const page = { cle: 'contact', fichier: 'contact', imagePartage: 'grok/contact-ouverture-1280.webp' };
 
 const BESOINS = [['lunettes', 'b1'], ['progressifs', 'b2'], ['lentilles', 'b3'], ['basse-vision', 'b4'], ['reglage', 'b5'], ['mallette', 'b6']];
 const LIEUX = [['domicile', 'lDomicile'], ['travail', 'lTravail'], ['etablissement', 'lEtablissement']];
+const POUR = [['moi', 'pMoi'], ['proche', 'pProche'], ['etablissement', 'pEtablissement']];
 const MOMENTS = [['matin', 'm1'], ['apres-midi', 'm2'], ['soir', 'm3']];
 const JOURS = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
 
-const choix = (c, nom, liste, type = 'radio') => html`${liste.map(([v, k], i) => html`<label class="puce-choix"><input type="${type}" name="${nom}" value="${v}"${type === 'radio' && i === 0 && nom === 'lieu' ? brut(' checked') : ''}><span>${c.t('contact.form.' + k)}</span></label>`)}`;
+const choix = (c, nom, liste, type = 'radio') => html`${liste.map(([v, k], i) => html`<label class="puce-choix"><input type="${type}" name="${nom}" value="${v}"${type === 'radio' && i === 0 && (nom === 'lieu' || nom === 'pour') ? brut(' checked') : ''}><span>${c.t('contact.form.' + k)}</span></label>`)}`;
 
 export default (c) => html`
 <section class="ouv-plein ouv-contact" id="debut">
@@ -21,7 +22,6 @@ export default (c) => html`
     <p class="statut" data-info-cle data-anime="gsap" data-statut data-souvert="${c.s('contact.statut.ouvert')}" data-sbientot="${c.s('contact.statut.bientot')}" data-sferme="${c.s('contact.statut.ferme')}" data-sdimanche="${c.s('contact.statut.dimanche')}" data-ssamedi="${c.s('contact.statut.samedi')}" data-sferie="${c.s('contact.statut.ferie')}"><span class="statut-point" aria-hidden="true" data-boucle-css></span><span data-statut-texte>${c.t('contact.hero.info')}</span></p>
     <p class="ouv-p masque-ecran-bas" data-anime="gsap">${c.t('contact.hero.texte')}</p>
   </div>
-  <div class="ouv-badge" data-iris-centre="disque" aria-hidden="true">${soleil({ classe: 'ouv-badge-svg' })}</div>
 </section>
 
 <section class="rendez-vous" id="rendez-vous">
@@ -31,6 +31,10 @@ export default (c) => html`
       ${titre(c, 'contact.form.titre')}
       <p data-anime>${c.t('contact.form.etapes')}</p>
       <form class="formulaire" data-formulaire novalidate data-anime>
+        <fieldset class="champ-groupe">
+          <legend>${c.t('contact.form.pour')}</legend>
+          <div class="puces">${choix(c, 'pour', POUR)}</div>
+        </fieldset>
         <fieldset class="champ-groupe">
           <legend>${c.t('contact.form.besoin')}</legend>
           <div class="puces">${choix(c, 'sujet', BESOINS, 'checkbox')}</div>
@@ -63,13 +67,13 @@ export default (c) => html`
           <label for="message">${c.t('contact.form.message')}</label>
           <textarea id="message" name="message" rows="3"></textarea>
         </div>
-        <p class="mention-donnees">${c.t('contact.form.donnees')} ${c.t('commun.confidentialite')}</p>
+        <p class="mention-donnees">${c.t('contact.form.donnees')}</p>
         <button class="bouton" type="submit">${c.t('contact.form.envoyer')}</button>
         <p data-message-envoi hidden role="status" tabindex="-1" data-texte="${c.s('contact.form.simule')}">${c.t('contact.form.simule')}</p>
       </form>
     </div>
     <aside class="recap" data-recap aria-live="polite">
-      <div class="recap-soleil" aria-hidden="true">${soleil({ classe: 'recap-soleil-svg', cercle: false })}</div>
+      ${icone('lunettes', 'picto recap-picto')}
       <p class="recap-titre">${c.t('contact.form.recap')}</p>
       <ul class="recap-liste" data-recap-liste><li>${c.t('contact.form.recapVide')}</li></ul>
       <p class="recap-tel">${boutonTel(c, c.site.contact.telephone)}</p>

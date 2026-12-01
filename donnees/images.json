@@ -123,7 +123,7 @@
     "nom": "yoann-camion",
     "source": "recu/opticien-domicile.jpg",
     "role": "galerie",
-    "alt": "Yoann Garnier devant son camion Héol Optic, sur le port d'Audierne, une mallette de montures à la main",
+    "alt": "Yoann Garnier devant son camion Héol Optic, sur le port d’Audierne, une mallette de montures à la main",
     "grok": false,
     "mention": null,
     "beaute": 4,
@@ -202,7 +202,7 @@
       "yoann-camion-mobile-640.webp": 61456,
       "yoann-camion-mobile-1080.webp": 130768
     },
-    "media": "c.media({ nom: 'yoann-camion', alt: \"Yoann Garnier devant son camion Héol Optic, sur le port d'Audierne, une mallette de montures à la main\", cadrage: '40% 45%', cadrageMobile: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+    "media": "c.media({ nom: 'yoann-camion', alt: \"Yoann Garnier devant son camion Héol Optic, sur le port d’Audierne, une mallette de montures à la main\", cadrage: '40% 45%', cadrageMobile: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
   },
   "yoann-portrait": {
     "nom": "yoann-portrait",
@@ -447,7 +447,7 @@
     "nom": "reglage",
     "source": "recu/reglage-reparation-lunette.jpg",
     "role": "vignette",
-    "alt": "Une monture écaille et les pinces de réglage de l'opticien sur un plan de travail en bois",
+    "alt": "Une monture écaille et les pinces de réglage de l’opticien sur un plan de travail en bois",
     "grok": false,
     "mention": null,
     "beaute": 4,
@@ -512,7 +512,7 @@
       "reglage-960.webp": 41112,
       "reglage-1280.webp": 62136
     },
-    "media": "c.media({ nom: 'reglage', alt: \"Une monture écaille et les pinces de réglage de l'opticien sur un plan de travail en bois\", cadrage: '53% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+    "media": "c.media({ nom: 'reglage', alt: \"Une monture écaille et les pinces de réglage de l’opticien sur un plan de travail en bois\", cadrage: '53% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
   },
   "montures-yeux-doux": {
     "nom": "montures-yeux-doux",
@@ -799,7 +799,7 @@
     "nom": "montures-enfants",
     "source": "recu/apercu-montures-8-net.jpg",
     "role": "produit",
-    "alt": "Deux peluches qui portent des lunettes d'enfant, une paire de vue bleue et une paire de soleil",
+    "alt": "Deux peluches qui portent des lunettes d’enfant, une paire de vue bleue et une paire de soleil",
     "grok": false,
     "mention": null,
     "beaute": 3,
@@ -863,13 +863,13 @@
       "montures-enfants-640.webp": 33440,
       "montures-enfants-940.webp": 61540
     },
-    "media": "c.media({ nom: 'montures-enfants', alt: \"Deux peluches qui portent des lunettes d'enfant, une paire de vue bleue et une paire de soleil\", cadrage: '52% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+    "media": "c.media({ nom: 'montures-enfants', alt: \"Deux peluches qui portent des lunettes d’enfant, une paire de vue bleue et une paire de soleil\", cadrage: '52% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
   },
   "montures-etui": {
     "nom": "montures-etui",
     "source": "recu/apercu-montures-10-net.jpg",
     "role": "produit",
-    "alt": "Plusieurs montures autour d'un étui noir ouvert, sur une table en bois",
+    "alt": "Plusieurs montures autour d’un étui noir ouvert, sur une table en bois",
     "grok": false,
     "mention": null,
     "beaute": 3,
@@ -933,7 +933,7 @@
       "montures-etui-640.webp": 49162,
       "montures-etui-940.webp": 112408
     },
-    "media": "c.media({ nom: 'montures-etui', alt: \"Plusieurs montures autour d'un étui noir ouvert, sur une table en bois\", cadrage: '58% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+    "media": "c.media({ nom: 'montures-etui', alt: \"Plusieurs montures autour d’un étui noir ouvert, sur une table en bois\", cadrage: '58% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
   },
   "montures-soleil": {
     "nom": "montures-soleil",
@@ -1152,7 +1152,7 @@
     "nom": "camion-blague",
     "source": "recu/opticien-audierne.jpg",
     "role": "vignette",
-    "alt": "L'arrière du camion Héol Optic au port : « Si vous n'arrivez pas à lire jusqu'au bout, c'est qu'il est temps de prendre rendez-vous »",
+    "alt": "L’arrière du camion Héol Optic au port : « Si vous n’arrivez pas à lire jusqu’au bout, c’est qu’il est temps de prendre rendez-vous »",
     "grok": false,
     "mention": null,
     "beaute": 3,
@@ -1214,13 +1214,13 @@
       "camion-blague-640.webp": 29350,
       "camion-blague-960.webp": 50312
     },
-    "media": "c.media({ nom: 'camion-blague', alt: \"L'arrière du camion Héol Optic au port : « Si vous n'arrivez pas à lire jusqu'au bout, c'est qu'il est temps de prendre rendez-vous »\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+    "media": "c.media({ nom: 'camion-blague', alt: \"L’arrière du camion Héol Optic au port : « Si vous n’arrivez pas à lire jusqu’au bout, c’est qu’il est temps de prendre rendez-vous »\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
   },
   "presse-ouest-france": {
     "nom": "presse-ouest-france",
     "source": "recu/ouest-france-opticien-domicile.jpg",
     "role": "vignette",
-    "alt": "Article d'Ouest-France : l'opticien Yoann Garnier se déplace à domicile avec plus de 300 montures",
+    "alt": "Article d’Ouest-France : l’opticien Yoann Garnier se déplace à domicile avec plus de 300 montures",
     "grok": false,
     "mention": null,
     "beaute": 2,
@@ -1287,13 +1287,13 @@
       "presse-ouest-france-960.webp": 110776,
       "presse-ouest-france-1240.webp": 152932
     },
-    "media": "c.media({ nom: 'presse-ouest-france', alt: \"Article d'Ouest-France : l'opticien Yoann Garnier se déplace à domicile avec plus de 300 montures\", cadrage: '50% 0%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+    "media": "c.media({ nom: 'presse-ouest-france', alt: \"Article d’Ouest-France : l’opticien Yoann Garnier se déplace à domicile avec plus de 300 montures\", cadrage: '50% 0%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
   },
   "presse-ile-de-sein": {
     "nom": "presse-ile-de-sein",
     "source": "recu/opticien-mobile.png",
     "role": "vignette",
-    "alt": "Article d'Ouest-France : un opticien fait des visites à domicile sur l'île de Sein",
+    "alt": "Article d’Ouest-France : un opticien fait des visites à domicile sur l’île de Sein",
     "grok": false,
     "mention": null,
     "beaute": 2,
@@ -1357,13 +1357,13 @@
       "presse-ile-de-sein-480.webp": 38044,
       "presse-ile-de-sein-542.webp": 46528
     },
-    "media": "c.media({ nom: 'presse-ile-de-sein', alt: \"Article d'Ouest-France : un opticien fait des visites à domicile sur l'île de Sein\", cadrage: '50% 0%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+    "media": "c.media({ nom: 'presse-ile-de-sein', alt: \"Article d’Ouest-France : un opticien fait des visites à domicile sur l’île de Sein\", cadrage: '50% 0%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
   },
   "presse-audierne": {
     "nom": "presse-audierne",
     "source": "recu/opticien-audierne-2.jpg",
     "role": "vignette",
-    "alt": "Page du magazine de la commune d'Audierne qui présente Héol Optic",
+    "alt": "Page du magazine de la commune d’Audierne qui présente Héol Optic",
     "grok": false,
     "mention": null,
     "beaute": 2,
@@ -1427,7 +1427,7 @@
       "presse-audierne-480.webp": 57994,
       "presse-audierne-703.webp": 107534
     },
-    "media": "c.media({ nom: 'presse-audierne', alt: \"Page du magazine de la commune d'Audierne qui présente Héol Optic\", cadrage: '50% 0%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+    "media": "c.media({ nom: 'presse-audierne', alt: \"Page du magazine de la commune d’Audierne qui présente Héol Optic\", cadrage: '50% 0%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
   },
   "grok/service-ouverture": {
     "nom": "grok/service-ouverture",
@@ -1607,7 +1607,7 @@
     "nom": "grok/accueil-essai",
     "source": "recu/grok/accueil-essai.jpg",
     "role": "galerie",
-    "alt": "Les mains de l'opticien déplient une paire de lunettes sur une table de cuisine, près d'une fenêtre",
+    "alt": "Les mains de l’opticien déplient une paire de lunettes sur une table de cuisine, près d’une fenêtre",
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
@@ -1674,13 +1674,13 @@
       "grok/accueil-essai-1168.webp": 164100,
       "grok/accueil-essai-1600.webp": 227358
     },
-    "media": "c.media({ nom: 'grok/accueil-essai', alt: \"Les mains de l'opticien déplient une paire de lunettes sur une table de cuisine, près d'une fenêtre\", cadrage: '41% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+    "media": "c.media({ nom: 'grok/accueil-essai', alt: \"Les mains de l’opticien déplient une paire de lunettes sur une table de cuisine, près d’une fenêtre\", cadrage: '41% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
   },
   "grok/lieu-domicile": {
     "nom": "grok/lieu-domicile",
     "source": "recu/grok/lieu-domicile.jpg",
     "role": "vignette",
-    "alt": "La porte bleue entrouverte d'une maison en pierre, des hortensias sur le seuil",
+    "alt": "La porte bleue entrouverte d’une maison en pierre, des hortensias sur le seuil",
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
@@ -1742,13 +1742,13 @@
       "grok/lieu-domicile-640.webp": 72190,
       "grok/lieu-domicile-800.webp": 109510
     },
-    "media": "c.media({ nom: 'grok/lieu-domicile', alt: \"La porte bleue entrouverte d'une maison en pierre, des hortensias sur le seuil\", cadrage: '55% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+    "media": "c.media({ nom: 'grok/lieu-domicile', alt: \"La porte bleue entrouverte d’une maison en pierre, des hortensias sur le seuil\", cadrage: '55% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
   },
   "grok/lieu-travail": {
     "nom": "grok/lieu-travail",
     "source": "recu/grok/lieu-travail.jpg",
     "role": "vignette",
-    "alt": "Un bureau clair près d'une grande fenêtre, une paire de lunettes pliée sur un carnet",
+    "alt": "Un bureau clair près d’une grande fenêtre, une paire de lunettes pliée sur un carnet",
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
@@ -1810,7 +1810,7 @@
       "grok/lieu-travail-640.webp": 42390,
       "grok/lieu-travail-800.webp": 61570
     },
-    "media": "c.media({ nom: 'grok/lieu-travail', alt: \"Un bureau clair près d'une grande fenêtre, une paire de lunettes pliée sur un carnet\", cadrage: '50% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+    "media": "c.media({ nom: 'grok/lieu-travail', alt: \"Un bureau clair près d’une grande fenêtre, une paire de lunettes pliée sur un carnet\", cadrage: '50% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
   },
   "grok/lieu-etablissement": {
     "nom": "grok/lieu-etablissement",
@@ -1884,7 +1884,7 @@
     "nom": "grok/service-verres",
     "source": "recu/grok/service-verres.jpg",
     "role": "vignette",
-    "alt": "Un verre de lunettes posé sur un rocher : à travers lui, l'horizon est net, le reste est flou",
+    "alt": "Un verre de lunettes posé sur un rocher : à travers lui, l’horizon est net, le reste est flou",
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 5,
@@ -1946,7 +1946,7 @@
       "grok/service-verres-640.webp": 36202,
       "grok/service-verres-800.webp": 50818
     },
-    "media": "c.media({ nom: 'grok/service-verres', alt: \"Un verre de lunettes posé sur un rocher : à travers lui, l'horizon est net, le reste est flou\", cadrage: '51% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+    "media": "c.media({ nom: 'grok/service-verres', alt: \"Un verre de lunettes posé sur un rocher : à travers lui, l’horizon est net, le reste est flou\", cadrage: '51% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
   },
   "grok/service-lentilles": {
     "nom": "grok/service-lentilles",
@@ -2020,7 +2020,7 @@
     "nom": "grok/service-basse-vision",
     "source": "recu/grok/service-basse-vision.jpg",
     "role": "vignette",
-    "alt": "Une grande loupe à manche en bois posée sur une nappe en lin, près d'une fenêtre",
+    "alt": "Une grande loupe à manche en bois posée sur une nappe en lin, près d’une fenêtre",
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
@@ -2082,7 +2082,7 @@
       "grok/service-basse-vision-640.webp": 76594,
       "grok/service-basse-vision-800.webp": 107960
     },
-    "media": "c.media({ nom: 'grok/service-basse-vision', alt: \"Une grande loupe à manche en bois posée sur une nappe en lin, près d'une fenêtre\", cadrage: '50% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+    "media": "c.media({ nom: 'grok/service-basse-vision', alt: \"Une grande loupe à manche en bois posée sur une nappe en lin, près d’une fenêtre\", cadrage: '50% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
   },
   "grok/etape-suivi": {
     "nom": "grok/etape-suivi",

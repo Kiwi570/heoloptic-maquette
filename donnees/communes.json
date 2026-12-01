@@ -1,0 +1,8 @@
+{
+  "source": "Communes des communautés de communes Cap Sizun – Pointe du Raz, Douarnenez Communauté et Haut Pays Bigouden (statuts et sites officiels), plus l’île de Sein. Liste à faire valider par Yoann.",
+  "secteurs": [
+    { "nom": "Cap Sizun", "communes": ["Audierne", "Esquibien", "Beuzec-Cap-Sizun", "Cléden-Cap-Sizun", "Confort-Meilars", "Goulien", "Mahalon", "Plogoff", "Plouhinec", "Pont-Croix", "Primelin", "Île-de-Sein"] },
+    { "nom": "Pays de Douarnenez", "communes": ["Douarnenez", "Poullan-sur-Mer", "Pouldergat", "Le Juch", "Kerlaz"] },
+    { "nom": "Haut Pays Bigouden", "communes": ["Pouldreuzic", "Plozévet", "Plovan", "Landudec", "Gourlizon", "Guiler-sur-Goyen", "Peumerit", "Plogastel-Saint-Germain", "Plonéour-Lanvern", "Tréogat"] }
+  ]
+}

@@ -7,7 +7,7 @@
    - echelle : la phrase du camion, ligne à ligne, de plus en plus petite ;
    - soleil-tourne, soleil-portrait : les rayons du soleil-œil tournent au défilement ;
    - ouvertures des pages : table-au-soleil, mise-au-point-ouverture, route-du-cap, titre-flou. */
-import { demarrer, boucle, etat, versObjet, quand, suivre, lacher } from './socle/index.js?v=1';
+import { demarrer, boucle, etat, versObjet, quand, suivre, lacher } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -211,23 +211,154 @@ function echelle() {
     },
   });
   /* Au défilement, la phrase glisse un peu plus lentement que la page. */
-  gsap.fromTo(h, { y: 40 }, { y: -20, ease: 'none', scrollTrigger: { trigger: h, start: 'top bottom', end: 'bottom top', scrub: 0.5 } });
+  gsap.fromTo(h, { y: 22 }, { y: -22, ease: 'none', scrollTrigger: { trigger: h, start: 'top bottom', end: 'bottom top', scrub: 0.5 } });
 }
 
-/* ---------- Montures en rangée : glisse au défilement sur ordinateur. ---------- */
+/* ---------- Montures en rangée : elle s'attrape à la souris (inertie), défile au doigt, et glisse un peu au défilement. ---------- */
 function rangee() {
-  const piste = $('[data-effet="montures-rangee"]');
-  if (!piste) return;
-  const mm = gsap.matchMedia();
-  mm.add('(min-width: 761px)', () => {
-    gsap.fromTo(piste, { x: () => Math.min(0, window.innerWidth * 0.08) }, {
-      x: () => -Math.max(0, piste.scrollWidth - document.documentElement.clientWidth + window.innerWidth * 0.04),
-      ease: 'none', scrollTrigger: { trigger: piste.closest('section'), start: 'top bottom', end: 'bottom top', scrub: 0.6, invalidateOnRefresh: true },
+  const zone = $('[data-rangee]'), piste = $('[data-effet="montures-rangee"]');
+  if (!zone || !piste) return;
+  gsap.fromTo(piste, { x: 40 }, { x: -40, ease: 'none', scrollTrigger: { trigger: zone, start: 'top bottom', end: 'bottom top', scrub: 0.6 } });
+  if (!window.matchMedia('(pointer: fine)').matches) return;
+  let x0 = 0, s0 = 0, v = 0, dernier = 0, tPrec = 0, bouge = false, actif = false, elan = null;
+  const stop = () => { if (elan) { cancelAnimationFrame(elan); elan = null; } };
+  zone.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0) return;
+    stop(); actif = true; bouge = false; x0 = e.clientX; s0 = zone.scrollLeft; dernier = e.clientX; tPrec = performance.now(); v = 0;
+  });
+  window.addEventListener('pointermove', (e) => {
+    if (!actif) return;
+    const dx = e.clientX - x0;
+    if (!bouge && Math.abs(dx) > 4) { bouge = true; zone.classList.add('en-glisse'); }
+    if (!bouge) return;
+    zone.scrollLeft = s0 - dx;
+    const t = performance.now(), dt = Math.max(1, t - tPrec);
+    v = (e.clientX - dernier) / dt; dernier = e.clientX; tPrec = t;
+  });
+  const lacherRangee = () => {
+    if (!actif) return;
+    actif = false; zone.classList.remove('en-glisse');
+    let vit = -v * 16;
+    const pas = () => { if (Math.abs(vit) < 0.4) { elan = null; return; } zone.scrollLeft += vit; vit *= 0.92; elan = requestAnimationFrame(pas); };
+    if (bouge) elan = requestAnimationFrame(pas);
+  };
+  window.addEventListener('pointerup', lacherRangee);
+  window.addEventListener('pointercancel', lacherRangee);
+  zone.addEventListener('dragstart', (e) => e.preventDefault());
+}
+
+/* ---------- Pour qui : trois situations, la photo s'ouvre en cercle depuis l'onglet choisi. ---------- */
+function pourQui() {
+  const onglets = $$('[data-pourqui]');
+  if (!onglets.length) return;
+  const visuel = $('[data-effet="pour-qui"]');
+  const panneaux = $$('[data-panneau]');
+  const images = $$('[data-image-pour]');
+  panneaux.forEach((p, i) => { p.hidden = i !== 0; });
+  const choisir = (b, focus = false) => {
+    const cle = b.dataset.pourqui;
+    onglets.forEach((o) => { const oui = o === b; o.setAttribute('aria-selected', String(oui)); o.tabIndex = oui ? 0 : -1; });
+    panneaux.forEach((p) => { p.hidden = p.dataset.panneau !== cle; });
+    const img = images.find((x) => x.dataset.imagePour === cle);
+    if (img && !img.classList.contains('pourqui-media--actif')) {
+      const avant = images.filter((x) => x.classList.contains('pourqui-media--actif'));
+      img.classList.add('pourqui-media--actif');
+      gsap.set(img, { zIndex: 2 });
+      gsap.fromTo(img, { clipPath: 'circle(0% at 12% 88%)' }, { clipPath: 'circle(150% at 12% 88%)', duration: 0.9, ease: 'power3.inOut', onComplete: () => {
+        avant.forEach((x) => { x.classList.remove('pourqui-media--actif'); gsap.set(x, { zIndex: 0 }); });
+        gsap.set(img, { zIndex: 1, clearProps: 'clipPath' });
+      } });
+    }
+    if (focus) b.focus();
+  };
+  onglets.forEach((b, i) => {
+    b.tabIndex = i === 0 ? 0 : -1;
+    b.addEventListener('click', () => choisir(b));
+    b.addEventListener('keydown', (e) => {
+      const n = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+      if (!n) return;
+      e.preventDefault();
+      choisir(onglets[(i + n + onglets.length) % onglets.length], true);
     });
   });
-  mm.add('(max-width: 760px)', () => {
-    gsap.fromTo(piste, { x: 40 }, { x: 0, ease: 'none', scrollTrigger: { trigger: piste, start: 'top bottom', end: 'top 50%', scrub: 0.5 } });
+  /* Au défilement, la photo se resserre doucement. */
+  if (visuel) gsap.fromTo(visuel, { scale: 0.94 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: visuel, start: 'top bottom', end: 'center center', scrub: 0.5 } });
+}
+
+/* ---------- La tournée : les étapes s'allument, le camion avance sur la route. ---------- */
+function tourneeEtapes() {
+  const s = $('.tournee');
+  if (!s) return;
+  const etapes = $$('.tournee-etape', s), visuels = $$('[data-visuel-etape]', s);
+  const route = $('.tournee-route', s), camion = $('.tournee-camion', s);
+  let courant = -1;
+  const activer = (i) => {
+    if (i === courant) return;
+    courant = i;
+    etapes.forEach((e, k) => e.classList.toggle('est-active', k === i));
+    visuels.forEach((v) => v.classList.toggle('est-visible', Number(v.dataset.visuelEtape) === i));
+  };
+  const mm = gsap.matchMedia();
+  mm.add('(min-width: 761px)', () => {
+    let largeur = 1;
+    const mesurer = () => { largeur = route ? route.clientWidth : 1; };
+    mesurer();
+    ST.addEventListener('refreshInit', mesurer);
+    const st = ST.create({
+      trigger: s, start: 'top top', end: 'bottom bottom', scrub: 0.4,
+      onUpdate: (t) => {
+        const p = t.progress;
+        if (camion) gsap.set(camion, { x: Math.min(1, (p * 4) / 3) * largeur });
+        activer(Math.min(3, Math.floor(p * 4 * 0.999 + 0.0001)));
+      },
+    });
+    return () => { st.kill(); ST.removeEventListener('refreshInit', mesurer); };
   });
+  mm.add('(max-width: 760px)', () => {
+    const sts = etapes.map((e, i) => ST.create({ trigger: e, start: 'top 60%', end: 'bottom 40%', onToggle: (t) => { if (t.isActive) activer(i); } }));
+    return () => sts.forEach((x) => x.kill());
+  });
+}
+
+/* ---------- Votre commune est-elle sur la tournée ? ---------- */
+function commune() {
+  const z = $('[data-commune]');
+  if (!z) return;
+  const champ = $('input', z), bouton = $('[data-commune-bouton]', z), rep = $('[data-commune-reponse]', z);
+  let secteurs = [];
+  try { secteurs = JSON.parse($('[data-communes]', z).textContent); } catch {}
+  const norm = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/^(le|la|les|l)[\s'’-]+/, '').replace(/[^a-z]/g, '');
+  const villes = $$('.carte-ville');
+  const verifier = () => {
+    const brut = champ.value.trim();
+    rep.hidden = false;
+    villes.forEach((v) => v.classList.remove('est-cherchee'));
+    if (!brut) { rep.textContent = rep.dataset.vide; rep.dataset.etat = 'vide'; return; }
+    const n = norm(brut);
+    let trouve = null;
+    secteurs.forEach((sct) => sct.communes.forEach((c) => { if (!trouve && norm(c) === n) trouve = { commune: c, secteur: sct.nom }; }));
+    const espace = (t) => t.replace(/ ([:!?;])/g, '\u00a0$1');
+    if (trouve) {
+      rep.textContent = espace(rep.dataset.oui.replace('{commune}', trouve.commune).replace('{secteur}', trouve.secteur));
+      rep.dataset.etat = 'oui';
+      villes.forEach((v) => { if (norm($('text', v).textContent) === n) v.classList.add('est-cherchee'); });
+    } else {
+      rep.textContent = espace(rep.dataset.non.replace('{commune}', brut));
+      rep.dataset.etat = 'non';
+    }
+    gsap.fromTo(rep, { y: 8, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'power2.out' });
+  };
+  bouton.addEventListener('click', verifier);
+  champ.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); verifier(); } });
+  champ.addEventListener('change', () => { if (champ.value.trim()) verifier(); });
+}
+
+/* ---------- Petits mouvements de section (service, montures). ---------- */
+function mouvementsDivers() {
+  const ch = $('[data-effet="conditions-chiffres"]');
+  if (ch) gsap.fromTo(ch, { y: 30 }, { y: -30, ease: 'none', scrollTrigger: { trigger: ch.closest('section'), start: 'top bottom', end: 'bottom top', scrub: 0.5 } });
+  const mt = $('[data-effet="mallette-titre"]');
+  if (mt) gsap.fromTo(mt, { y: 40 }, { y: -40, ease: 'none', scrollTrigger: { trigger: mt.closest('section'), start: 'top top', end: 'bottom bottom', scrub: 0.5 } });
 }
 
 /* ---------- Questions fréquentes : ouverture et fermeture animées. ---------- */
@@ -374,6 +505,7 @@ function contact() {
   const lire = () => {
     const nom = (n) => $$(`[name="${n}"]:checked`, form).map((x) => x.nextElementSibling.textContent.trim());
     const items = [];
+    const q = nom('pour'); if (q.length) items.push(q.join(', '));
     const b = nom('sujet'); if (b.length) items.push(b.join(', '));
     const l = nom('lieu'); if (l.length) items.push(l.join(', '));
     const c = $('[name="commune"]', form).value.trim(); if (c) items.push(c);
@@ -403,6 +535,10 @@ demarrer({
     tournee();
     echelle();
     rangee();
+    pourQui();
+    tourneeEtapes();
+    commune();
+    mouvementsDivers();
     faq();
     filtres();
     visionneuse();

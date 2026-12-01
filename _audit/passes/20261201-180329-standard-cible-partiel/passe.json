@@ -1,0 +1,21 @@
+{
+ "id": "20261201-180329-standard-cible-partiel",
+ "date": "2026-12-01T18:13:32.273Z",
+ "niveau": "standard",
+ "pages": "/,/contact,/le-service,/les-montures",
+ "etapes": [
+  "fichiers",
+  "grille",
+  "mesures",
+  "films",
+  "parcours",
+  "ecran",
+  "mouvement"
+ ],
+ "version": "2",
+ "echecs": 8,
+ "aRegarder": 18,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

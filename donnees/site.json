@@ -2,7 +2,7 @@
   "nom": "Héol Optic",
   "adresse": "https://heoloptic-maquette.vercel.app",
   "siteActuel": "www.heoloptic.fr",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "service", "montures", "yoann", "contact"],
   "actionEntete": { "page": "contact", "ancre": "rendez-vous" },

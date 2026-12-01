@@ -1,6 +1,6 @@
 /* Les montures : ouverture plein cadre, la mallette qui s'ouvre, les marques, la galerie filtrable. */
 import { html } from '../../outils/gabarit.mjs';
-import { titre, surtitre, soleil, flou, appelFinal } from '../gabarits/elements.mjs';
+import { titre, surtitre, soleil, flou, appelFinal, icone } from '../gabarits/elements.mjs';
 
 export const page = { cle: 'montures', fichier: 'les-montures', imagePartage: 'montures-ouverture-1280.webp' };
 
@@ -17,7 +17,7 @@ export default (c) => html`
     <h1 class="titre ouv-titre" data-anime="gsap"><span class="hl"><span class="hero-ligne">${c.t('montures.hero.titre1')}</span></span> <span class="hl"><em class="hero-ligne">${c.t('montures.hero.titre2')}</em></span></h1>
     <p class="ouv-p masque-ecran-tres-bas" data-anime="gsap">${c.t('montures.hero.texte')}</p>
     <p class="actions" data-anime="gsap">${c.lien('contact', { ancre: 'rendez-vous', params: 'sujet=mallette', classe: 'bouton', texte: c.t('montures.hero.action'), attrs: 'data-action-principale' })}</p>
-    <p class="hero-info" data-info-cle data-anime="gsap">${soleil({ classe: 'puce-soleil', cercle: false })}<span>${c.t('montures.hero.info')}</span></p>
+    <p class="hero-info" data-info-cle data-anime="gsap">${icone('camion', 'puce-picto')}<span>${c.t('montures.hero.info')}</span></p>
   </div>
   <div class="ouv-badge ouv-badge--verre" data-iris-centre="disque" aria-hidden="true">${soleil({ classe: 'ouv-badge-svg', cercle: false, pupille: false, r1: 70, r2: 96, rayons: 48 })}</div>
 </section>
@@ -25,7 +25,7 @@ export default (c) => html`
 <section class="mallette-scene fond-marine" id="mallette" data-fx="plein-ecran" data-fx-depart="inset(18% 22% 18% 22% round 24px)">
   <div class="mallette-collant" data-collant>
     ${c.media({ nom: 'mallette', alt: c.s('montures.mallette.alt'), cadrage: '50% 50%', classe: 'mallette-media', sizes: '100vw', attrs: 'data-fx-cible' })}
-    <h2 class="mallette-titre"><span data-fx-ecarte="g">${c.t('montures.mallette.g')}</span> <em data-fx-ecarte="d">${c.t('montures.mallette.d')}</em></h2>
+    <h2 class="mallette-titre" data-effet="mallette-titre"><span>${c.t('montures.mallette.g')}</span> <em>${c.t('montures.mallette.d')}</em></h2>
     <p class="mallette-apres" data-fx-apres>${c.t('montures.mallette.apres')}</p>
   </div>
 </section>
@@ -35,7 +35,7 @@ export default (c) => html`
     ${surtitre(c, 'montures.marques.surtitre')}
     ${titre(c, 'montures.marques.titre')}
     <ul class="marques-liste" data-anime="cascade">${c.donnees.marques.map((m) => html`<li class="marque${m.image ? '' : ' marque--texte'}">
-      ${m.image ? c.media({ nom: m.image, alt: m.alt, classe: 'marque-media', sizes: '(max-width: 760px) 100vw, 25vw' }) : html`<div class="marque-visuel" data-visuel>${soleil({ classe: 'marque-soleil' })}<span>${m.nom}</span></div>`}
+      ${m.image ? c.media({ nom: m.image, alt: m.alt, classe: 'marque-media', sizes: '(max-width: 760px) 100vw, 25vw' }) : html`<div class="marque-visuel" data-visuel>${icone('lunettes', 'picto marque-picto')}<span>${m.nom}</span></div>`}
       <h3>${m.nom}</h3>
       <p>${m.texte}</p>
     </li>`)}</ul>
@@ -63,7 +63,7 @@ export default (c) => html`
       ${FILTRES.map((f, i) => html`<button type="button" class="filtre" data-filtre="${f}" aria-pressed="${i === 0 ? 'true' : 'false'}">${c.t('montures.galerie.' + f)}</button>`)}
       <span class="filtres-compte" aria-live="polite" data-compte-modele="${c.s('montures.galerie.compte')}">${c.s('montures.galerie.compte').replace('{n}', c.donnees.montures.filter((m) => !['montures-yeux-doux', 'montures-poteau'].includes(m.image)).length)}</span>
     </div>
-    <ul class="galerie-grille" data-anime="cascade" data-galerie-grille>${c.donnees.montures.filter((m) => !['montures-yeux-doux', 'montures-poteau'].includes(m.image)).map((m, i) => html`<li class="galerie-item" data-type="${m.type}" id="photo-${m.image}">
+    <ul class="galerie-grille galerie-mosaique" data-anime="cascade" data-galerie-grille>${c.donnees.montures.filter((m) => !['montures-yeux-doux', 'montures-poteau'].includes(m.image)).map((m, i) => html`<li class="galerie-item" data-type="${m.type}" id="photo-${m.image}">
       <button type="button" class="galerie-bouton" data-visionneuse="${i}" aria-label="${c.s('commun.agrandir')} : ${m.titre}">
         ${c.media({ nom: m.image, alt: m.alt, classe: 'galerie-media', sizes: '(max-width: 760px) 100vw, 33vw' })}
       </button>
@@ -72,5 +72,5 @@ export default (c) => html`
   </div>
 </section>
 
-${appelFinal(c, 'montures.fin', { sujet: 'mallette' })}
+${appelFinal(c, 'montures.fin', { sujet: 'mallette', image: 'grok/accueil-essai', alt: c.s('accueil.lieux.alt') })}
 `;

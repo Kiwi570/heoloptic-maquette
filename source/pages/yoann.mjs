@@ -1,6 +1,6 @@
 /* Qui suis-je ? Yoann Garnier : parcours, le nom Héol, la presse. */
 import { html } from '../../outils/gabarit.mjs';
-import { titre, surtitre, boutonTel, soleil, attrsFlou, appelFinal } from '../gabarits/elements.mjs';
+import { titre, surtitre, boutonTel, soleil, attrsFlou, appelFinal, icone } from '../gabarits/elements.mjs';
 
 export const page = { cle: 'yoann', fichier: 'qui-suis-je', imagePartage: 'yoann-portrait-800.webp' };
 
@@ -12,7 +12,7 @@ export default (c) => html`
       <h1 class="titre ouv-titre" data-anime="gsap"><span class="hl"><span class="hero-ligne">${c.t('yoann.hero.titre1')}</span></span> <span class="hl"><em class="hero-ligne">${c.t('yoann.hero.titre2')}</em></span></h1>
       <p class="ouv-p" data-anime="gsap">${c.t('yoann.hero.texte')}</p>
       <p class="actions" data-anime="gsap">${boutonTel(c, c.s('yoann.hero.action'), 'data-action-principale')}</p>
-      <p class="hero-info" data-info-cle data-anime="gsap">${soleil({ classe: 'puce-soleil', cercle: false })}<span>${c.t('yoann.hero.info')}</span></p>
+      <p class="hero-info" data-info-cle data-anime="gsap">${icone('telephone', 'puce-picto')}<span>${c.t('yoann.hero.info')}</span></p>
     </div>
     <div class="ouv-portrait-visuel">
       <div class="ouv-portrait-rayons" data-effet="soleil-portrait" aria-hidden="true">${soleil({ classe: 'ouv-portrait-rayons-svg', cercle: false, pupille: false, r1: 74, r2: 98, rayons: 64 })}</div>
@@ -65,5 +65,5 @@ export default (c) => html`
   </div>
 </section>
 
-${appelFinal(c, 'yoann.fin')}
+${appelFinal(c, 'yoann.fin', { image: 'grok/contact-ouverture', alt: c.s('contact.hero.alt') })}
 `;

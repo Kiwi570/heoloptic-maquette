@@ -23,6 +23,8 @@ for (const nom of NOMS) for (const suffixe of ['', '-mobile']) {
   if (!src) continue;
   const sortie = join(racine, 'assets/images/flou', `${nom.replace('grok/', 'grok-')}${suffixe}.webp`);
   mkdirSync(dirname(sortie), { recursive: true });
-  await sharp(src).resize({ width: 420 }).blur(7).modulate({ brightness: 1.03 }).webp({ quality: 62 }).toFile(sortie);
+  /* Ouvertures à verre : un flou plus léger, la photo reste lisible autour du verre. */
+  const force = { 'accueil-ouverture': 3.2, 'montures-ouverture': 4.5 }[nom] || 7;
+  await sharp(src).resize({ width: 520 }).blur(force).modulate({ brightness: 1.03 }).webp({ quality: 66 }).toFile(sortie);
   console.log('flou', sortie.replace(racine + '/', ''));
 }

@@ -1,4 +1,4 @@
-# Héol Optic : maquette v1
+# Héol Optic : maquette v2
 
 Maquette de présentation du site de Héol Optic, opticien à domicile (Yoann Garnier) dans le Cap Sizun, le Pays de Douarnenez et le Haut Pays Bigouden.
 Adresse prévue : https://heoloptic-maquette.vercel.app
@@ -9,7 +9,7 @@ Direction « Héol, le soleil du Cap » : sable, encre marine, bleu mer et l'ora
 
 | Page | Adresse | Ouverture |
 |---|---|---|
-| Accueil | `/` | Texte à gauche, photo des montures face à la mer avec le verre correcteur (nette à travers le verre, puis partout au défilement) |
+| Accueil | `/` | Texte à gauche, photo des montures face à la mer avec le verre correcteur (nette à travers le verre, puis partout au défilement). Ensuite : concept, « Pour qui ? », la tournée en 4 étapes, la rangée de montures, les conditions en chiffres, Yoann, la zone avec « Votre commune est-elle sur la tournée ? », la phrase du camion et le rappel express |
 | Le service | `/le-service` | Plein cadre, table de cuisine face à la mer |
 | Les montures | `/les-montures` | Plein cadre, montures sur le rocher : la photo fait la mise au point depuis le verre |
 | Qui suis-je ? | `/qui-suis-je` | Portrait de Yoann dans un soleil |
@@ -24,6 +24,19 @@ Pages du site actuel non reprises telles quelles : aucune. Le site actuel est un
 - `node outils/generer.mjs` écrit les pages ; `node outils/flous.mjs` refait les versions floues des images (effet « mise au point ») après `produire.mjs`.
 - Images : `plan-images.json`, puis le pipeline de la bibliothèque (`produire.mjs`, `partage.mjs`).
 - Audit : `node _audit/audit.mjs` (standard), `--complet` pour la version finale. Rapport dans `_audit/rapport/`.
+
+## Nouveautés v2 à faire valider
+
+- **Liste des communes** (`donnees/communes.json`) utilisée par « Votre commune est-elle sur la tournée ? » : communes des communautés de communes Cap Sizun – Pointe du Raz, Douarnenez Communauté et Haut Pays Bigouden, plus l'île de Sein. Construite d'après les statuts officiels, **à faire valider par Yoann** (communes ajoutées ou retirées). Une commune absente reçoit « autres secteurs possibles sur demande : appelez Yoann ».
+- **« Pour qui ? »** (`donnees/pourqui.json`) : trois situations (pour moi, pour un proche, pour un établissement). Les textes reprennent les lieux et services du site actuel ; à relire par Yoann.
+- **Rappel express** (bas de l'accueil) : nom et téléphone, simulé dans la maquette comme le formulaire de contact.
+- **Formulaire de contact** : nouvelle question « Pour qui ? » (moi, un proche, un établissement), reprise dans le récapitulatif.
+- L'accueil fait environ 13 écrans sur ordinateur (la tournée se déroule sur deux écrans et demi en restant à l'écran) : c'est voulu, chaque section a un rôle ; à alléger si le client préfère une page plus courte.
+
+## Encore à obtenir du client (lot C)
+
+- Le texte exact de quelques avis Google, avec le prénom et la date, pour une section « Ils en parlent » (rien n'est inventé en attendant).
+- Des photos réelles d'une visite (avec accord des personnes) et de l'atelier, pour remplacer une partie des illustrations générées.
 
 ## À fournir par le client (marqué « à compléter » sur le site)
 

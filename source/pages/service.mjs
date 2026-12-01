@@ -12,9 +12,8 @@ export default (c) => html`
     <h1 class="titre ouv-titre" data-anime="gsap"><span class="hl"><span class="hero-ligne">${c.t('service.hero.titre1')}</span></span> <span class="hl"><em class="hero-ligne">${c.t('service.hero.titre2')}</em></span></h1>
     <p class="ouv-p masque-ecran-tres-bas" data-anime="gsap">${c.t('service.hero.texte')}</p>
     <p class="actions" data-anime="gsap">${boutonTel(c, c.s('service.hero.action'), 'data-action-principale')}</p>
-    <p class="hero-info" data-info-cle data-anime="gsap">${soleil({ classe: 'puce-soleil', cercle: false })}<span>${c.t('service.hero.info')}</span></p>
+    <p class="hero-info" data-info-cle data-anime="gsap">${icone('camion', 'puce-picto')}<span>${c.t('service.hero.info')}</span></p>
   </div>
-  <div class="ouv-badge" data-iris-centre="disque" aria-hidden="true">${soleil({ classe: 'ouv-badge-svg' })}</div>
 </section>
 
 <section class="deroule" id="deroule">
@@ -24,7 +23,7 @@ export default (c) => html`
   </div>
   <ol class="conteneur deroule-liste">${c.donnees.etapes.map((e, i) => html`<li class="deroule-etape${i % 2 ? ' deroule-etape--inverse' : ''}" id="etape-${i + 1}">
     <div class="deroule-texte">
-      <span class="etape-n" data-anime>${soleil({ classe: 'etape-soleil', cercle: false })}<b>${e.n}</b></span>
+      <span class="etape-n" data-anime><b>${e.n}</b></span>
       <h3 data-anime="lignes">${e.titre}</h3>
       <p data-anime>${e.long}</p>
       ${i === 0 ? html`<p data-anime>${boutonTel(c, c.site.contact.telephone)}</p>` : ''}
@@ -65,7 +64,7 @@ export default (c) => html`
     <div class="conditions-tete">
       ${surtitre(c, 'service.conditions.surtitre')}
       ${titre(c, 'service.conditions.titre')}
-      <div class="conditions-soleil" data-effet="soleil-tourne" aria-hidden="true">${soleil({ classe: 'conditions-soleil-svg' })}</div>
+      <p class="conditions-chiffres" aria-hidden="true" data-effet="conditions-chiffres"><span>1 €</span><span>2 ans</span><span>3 mois</span></p>
     </div>
     <div>
       <dl class="conditions-liste" data-anime="cascade">${c.donnees.conditions.map((x) => html`<div class="condition"><dt>${x.titre}</dt><dd>${x.texte}</dd></div>`)}</dl>
@@ -85,5 +84,5 @@ export default (c) => html`
   </div>
 </section>
 
-${appelFinal(c, 'service.fin')}
+${appelFinal(c, 'service.fin', { image: 'yoann-camion', alt: c.s('accueil.concept.alt'), cadrage: '40% 45%' })}
 `;

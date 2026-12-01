@@ -3,5 +3,5 @@
   { "cle": "travail", "nom": "Au travail", "icone": "travail" },
   { "cle": "foyer", "nom": "En foyer de vie", "icone": "foyer" },
   { "cle": "ehpad", "nom": "En EHPAD", "icone": "ehpad" },
-  { "cle": "hopital", "nom": "À l'hôpital", "icone": "hopital" }
+  { "cle": "hopital", "nom": "À l’hôpital", "icone": "hopital" }
 ]

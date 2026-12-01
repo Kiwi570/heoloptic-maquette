@@ -25,13 +25,15 @@ const ICONES = {
   mallette: '<path d="M8 22 H56 V50 H8 Z M24 22 V15 H40 V22 M8 34 H56 M18 42 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M36 42 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M28 42 H36"/>',
   lunettes: '<path d="M6 34 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0 M38 34 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0 M26 32 Q32 27 38 32 M6 32 L2 24 M58 32 L62 24"/>',
   tournevis: '<path d="M14 50 L30 34 M30 34 L44 20 L50 26 L36 40 Z M44 20 L50 14 L56 20 L50 26"/>',
+  camion: '<path d="M6 18 H38 V44 H6 Z M38 26 H50 L58 36 V44 H38 M14 50 a5 5 0 1 0 0.1 0 M46 50 a5 5 0 1 0 0.1 0"/>',
+  proche: '<path d="M22 24 a8 8 0 1 0 0.1 0 M44 28 a6 6 0 1 0 0.1 0 M8 54 Q10 36 22 36 Q34 36 36 54 M36 46 Q38 38 44 38 Q52 38 56 54"/>',
 };
 export const icone = (nom, classe = 'picto') => brut(`<svg class="${classe}" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">${ICONES[nom] || ''}</g></svg>`);
 
-/* Appel final : soleil, titre, texte, deux actions. Le soleil est le visuel de la section. */
-export const appelFinal = (c, cle, { sujet = '' } = {}) => html`<section class="appel" id="appel" data-visuel>
+/* Appel final des pages intérieures : une vraie photo, le titre et le numéro en grand. */
+export const appelFinal = (c, cle, { sujet = '', image, alt, cadrage = '50% 50%' } = {}) => html`<section class="appel fond-sable" id="appel">
   <div class="conteneur appel-grille">
-    <div class="appel-soleil" data-effet="soleil-tourne">${soleil({ classe: 'appel-soleil-svg' })}</div>
+    ${c.media({ nom: image, alt, cadrage, classe: 'appel-media', sizes: '(max-width: 760px) 100vw, 46vw', attrs: attrsFlou(image) })}
     <div>
       <h2 class="titre" data-anime="lignes">${c.t(cle + '.titre1')} <em>${c.t(cle + '.titre2')}</em></h2>
       <p data-anime>${c.t(cle + '.texte')}</p>
